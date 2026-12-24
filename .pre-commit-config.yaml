@@ -1,0 +1,20 @@
+# Copy to a repository as .pre-commit-config.yaml, then run: pre-commit install
+# Uses the gitleaks and ruff already on this Mac, so nothing is downloaded.
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: Scan staged changes for secrets
+        entry: gitleaks git --pre-commit --redact --staged --verbose
+        language: system
+        pass_filenames: false
+      - id: ruff-check
+        name: Lint Python
+        entry: ruff check --force-exclude
+        language: system
+        types_or: [python, pyi, jupyter]
+      - id: ruff-format
+        name: Check Python formatting
+        entry: ruff format --check --force-exclude
+        language: system
+        types_or: [python, pyi, jupyter]
