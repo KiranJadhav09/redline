@@ -43,4 +43,9 @@ The idea **holds up** only if, after 2014, the primary signal's return after cos
 - Large companies only. The paper covers all US stocks and also uses quarterly reports.
 
 ## Deviations
-None yet.
+**1. Before any return was calculated: how the primary signal is measured.** The long-history text turned out to have no punctuation or capitals, so it has no sentences. A first run gave only 0 or 1. The redline share is now the share of this year's words that are not part of any 8-word run found in last year's text. Tokens containing digits are ignored. The idea is the same: the share of the section that is new.
+
+**2. Before any return was calculated: failed extractions are removed.** Some records hold the wrong part of the report. A pair is dropped if either text is outside 500 to 50,000 words, or if the length changes more than three times.
+
+
+**3. Found when the backtest ran: the deciding period is shorter.** The filings end in December 2023 and a filing is used for at most 12 months, so too few companies can be ranked after February 2024. The period is January 2015 to February 2024 (110 months), not December 2024. In the same way the paper era starts in April 2007 (93 months).
