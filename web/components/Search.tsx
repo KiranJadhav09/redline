@@ -1,6 +1,6 @@
 "use client";
 import { useRef, useState } from "react";
-import { search, type Hit, type Mode } from "@/lib/search";
+import { loadText, search, type Hit, type Mode } from "@/lib/search";
 
 const TRY = ["employees working from home", "theaters and parks closing", "tariffs on goods from China", "attacks on computer systems"];
 const MODES: [Mode, string][] = [
@@ -15,6 +15,7 @@ export function Search({ best }: { best: Mode }) {
   const [hits, setHits] = useState<Hit[] | null>(null);
   const [state, setState] = useState<"idle" | "busy" | "error">("idle");
   const [took, setTook] = useState(0);
+  const [note, setNote] = useState("");
   const turn = useRef(0);
 
   async function go(text: string, m: Mode) {
@@ -22,7 +23,16 @@ export function Search({ best }: { best: Mode }) {
     const mine = ++turn.current;
     setState("busy");
     try {
-      await search("warm up", m, 1);
+      await loadText();
+      try {
+        await search("warm up", m, 1);
+        setNote("");
+      } catch {
+        // The model needs WebAssembly. Without it, matching words still works.
+        m = "keyword";
+        setMode(m);
+        setNote(" The meaning model could not load here, so this searched by words.");
+      }
       const t0 = performance.now();
       const res = await search(text, m);
       if (mine !== turn.current) return;
@@ -84,7 +94,7 @@ export function Search({ best }: { best: Mode }) {
       <p className="quiet status" role="status">
         {state === "busy" && "Loading the index into your browser. The first search takes a few seconds."}
         {state === "error" && "The search files did not load. Check your connection and search again."}
-        {state === "idle" && hits && (hits.length ? `Found in ${Math.max(1, Math.round(took))} ms, on your device.` : "Nothing matched. Try other words, or search by meaning.")}
+        {state === "idle" && hits && (hits.length ? `Found in ${Math.max(1, Math.round(took))} ms, on your device.${note}` : "Nothing matched. Try other words, or search by meaning.")}
       </p>
       {hits && hits.length > 0 && (
         <ol className={state === "busy" ? "hits dim" : "hits"}>

@@ -33,7 +33,7 @@ let meaningReady: Promise<void> | null = null;
 
 export function loadText(): Promise<void> {
   textReady ??= (async () => {
-    const r = await fetch("/d/search.json");
+    const r = await fetch("d/search.json");
     if (!r.ok) throw new Error("The passages did not load.");
     raw = await r.json();
     post = new Map();
@@ -61,15 +61,16 @@ export function loadMeaning(): Promise<void> {
   meaningReady ??= (async () => {
     const [{ pipeline, env }, buf] = await Promise.all([
       import("@huggingface/transformers"),
-      fetch("/d/vectors.bin").then((r) => {
+      fetch("d/vectors.bin").then((r) => {
         if (!r.ok) throw new Error("The meaning index did not load.");
         return r.arrayBuffer();
       }),
     ]);
     env.allowRemoteModels = false;
     env.allowLocalModels = true;
-    env.localModelPath = "/models/";
-    if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = "/ort/";
+    // Relative to the page, so the site also works when it is hosted under a folder
+    env.localModelPath = new URL("models/", document.baseURI).href;
+    if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = new URL("ort/", document.baseURI).href;
     const pipe = await pipeline("feature-extraction", "minilm", { dtype: "q8", device: "wasm" });
     vectors = new Int8Array(buf);
     embed = async (q) => (await pipe(q, { pooling: "mean", normalize: true })).data as Float32Array;

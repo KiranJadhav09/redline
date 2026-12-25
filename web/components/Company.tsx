@@ -14,7 +14,7 @@ export function Company({ firms, start }: { firms: Site["firms"]; start: string 
 
   useEffect(() => {
     let live = true;
-    fetch(`/d/firm/${t}.json`)
+    fetch(`d/firm/${t}.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((data) => live && setGot({ t, data }))
       .catch(() => live && setGot({ t, error: true }));

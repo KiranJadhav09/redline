@@ -10,7 +10,7 @@ const NAMES: Record<string, string> = {
 };
 const END = {
   answered: "Answer released",
-  cannot_answer: "Declined: the data cannot answer this",
+  cannot_answer: "Declined",
   withheld: "Answer withheld: it did not pass the checks",
 };
 
