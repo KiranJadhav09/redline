@@ -1,5 +1,7 @@
 # Redline
 
+**Live site:** https://redline-research-eta.vercel.app
+
 An AI research desk that finds what companies changed in their yearly risk reports, answers questions about the changes with exact quotes, and tests whether the changes predict returns.
 
 **The answer: they did not.** From January 2015 to February 2022, buying the large US companies that changed least and shorting those that changed most returned -0.3% a year after costs. The pass mark was fixed before the test.
@@ -21,7 +23,7 @@ An AI research desk that finds what companies changed in their yearly risk repor
 make setup      # Python packages
 make preview    # open the built site at http://localhost:8160
 make test
-make deploy     # build and put it on Vercel; asks you to sign in once
+make deploy     # build and put it on Vercel; asks you to sign in if needed
 ```
 
 Rebuild from nothing with `make data universe history backtest rag evals export web`. About 30 GB passes through and 6 GB is kept. `evals` needs [Ollama](https://ollama.com) running with `qwen3.5:9b`.
