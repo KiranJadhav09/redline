@@ -1,0 +1,402 @@
+[
+ {
+  "id": "ARE-67",
+  "question": "How might proposed shifts in American taxation affect Alexandria Real Estate Equities and its commercial clients?"
+ },
+ {
+  "id": "APTV-5",
+  "question": "How might ongoing government restrictions related to the pandemic affect Aptiv's future financial performance?"
+ },
+ {
+  "id": "NRG-21",
+  "question": "What limitations exist regarding NRG Energy's ability to guarantee the effectiveness of its insurance, vendor warranties, and contractor performance agreements?"
+ },
+ {
+  "id": "NEM-1",
+  "question": "How did the pandemic affect Newmont's mining operations and project timelines?"
+ },
+ {
+  "id": "APD-2",
+  "question": "How might government-mandated facility closures or social distancing rules affect Air Products' operations and financial stability?"
+ },
+ {
+  "id": "AVGO-14",
+  "question": "How would a shutdown of the Fort Collins manufacturing plant specifically impact Broadcom's wireless division?"
+ },
+ {
+  "id": "CFG-12",
+  "question": "How did the economic uncertainty caused by the pandemic affect Citizens Financial Group's credit loss provisions during the first half of 2020?"
+ },
+ {
+  "id": "COST-17",
+  "question": "How might severe disruptions impact Costco's physical operations, workforce availability, supply chain logistics, and product inventory?"
+ },
+ {
+  "id": "CMG-35",
+  "question": "How does Chipotle Mexican Grill handle the risk that external vendors might fail to keep their services secure and running properly?"
+ },
+ {
+  "id": "TJX-3",
+  "question": "What specific operational changes did TJX Companies implement in March 2020 to address the pandemic?"
+ },
+ {
+  "id": "EBAY-32",
+  "question": "What are the potential risks and uncertainties associated with completing the sale of eBay's Classifieds business?"
+ },
+ {
+  "id": "PFG-26",
+  "question": "How might interest rate fluctuations or stock market instability impact Principal Financial Group's financial performance?"
+ },
+ {
+  "id": "MSI-18",
+  "question": "How does expanding Motorola Solutions' product lineup affect its legal responsibilities and potential exposure to government oversight?"
+ },
+ {
+  "id": "AJG-32",
+  "question": "How does Arthur J. Gallagher & Co. describe the vulnerability of its consulting revenue compared to traditional brokerage commissions during an economic downturn?"
+ },
+ {
+  "id": "JPM-29",
+  "question": "How will Brexit impact JPMorgan Chase's ability to operate across the UK and EU markets?"
+ },
+ {
+  "id": "F-3",
+  "question": "How did the pandemic impact Ford's production schedule and global vehicle sales?"
+ },
+ {
+  "id": "STT-21",
+  "question": "How does State Street Corporation manage the risk associated with repurchase agreements where it provides guarantees to clients?"
+ },
+ {
+  "id": "IRM-1",
+  "question": "What specific risks does Iron Mountain face regarding customer reliance on physical record storage and future service demand?"
+ },
+ {
+  "id": "ORLY-7",
+  "question": "How might violations of ethical, safety, or legal standards impact O'Reilly Automotive's standing with customers and regulators?"
+ },
+ {
+  "id": "MPC-1",
+  "question": "How did the global health crisis affect demand for your refined fuels and what is the resulting impact on your overall operations?"
+ },
+ {
+  "id": "HIG-30",
+  "question": "How might Hartford's exposure to societal challenges like income inequality or climate change affect its future claim handling expenses?"
+ },
+ {
+  "id": "O-4",
+  "question": "How did government-imposed restrictions and client decisions to close properties affect Realty Income's operations during the pandemic?"
+ },
+ {
+  "id": "LUV-48",
+  "question": "How might new federal aviation rules impact Southwest Airlines' profitability and operational capacity?"
+ },
+ {
+  "id": "RMD-20",
+  "question": "How might changes in customer satisfaction, pricing strategy, economic conditions, or competitor actions impact ResMed's revenue growth?"
+ },
+ {
+  "id": "COR-27",
+  "question": "How might the ongoing pandemic impact Cencora's ability to fulfill orders and generate revenue?"
+ },
+ {
+  "id": "PEP-8",
+  "question": "What specific shifts in customer behavior and external factors could cause PepsiCo's sales to decline or trigger public protests against its products?"
+ },
+ {
+  "id": "DAL-49",
+  "question": "How might operational issues at key airports or technical failures with specific aircraft models impact Delta Air Lines?"
+ },
+ {
+  "id": "REGN-86",
+  "question": "What are the potential legal and financial consequences for Regeneron Pharmaceuticals if it violates FDA regulations on drug promotion?"
+ },
+ {
+  "id": "REGN-73",
+  "question": "What specific decision did Regeneron make regarding its fasinumab clinical trial in August 2020?"
+ },
+ {
+  "id": "CRM-49",
+  "question": "What specific risks could cause Salesforce to miss its financial forecasts for revenue and earnings?"
+ },
+ {
+  "id": "AEP-0",
+  "question": "What specific operational challenges does American Electric Power encounter when trying to build and manage its power generation and transmission infrastructure?"
+ },
+ {
+  "id": "PVH-6",
+  "question": "How does PVH convert its foreign subsidiary financial results and balances into US dollars for reporting?"
+ },
+ {
+  "id": "PPG-0",
+  "question": "How did the ongoing public health crisis and related government restrictions impact PPG Industries' financial condition and operational capabilities?"
+ },
+ {
+  "id": "EXPD-12",
+  "question": "How might the shift to remote work during the pandemic influence Expeditors International's capacity to keep or hire top talent?"
+ },
+ {
+  "id": "TPR-47",
+  "question": "How might ongoing financial struggles in the retail sector and the lingering effects of the pandemic impact the number and distribution of wholesale partners carrying your brand's products?"
+ },
+ {
+  "id": "MDLZ-2",
+  "question": "How did the pandemic impact Mondelez International's sales trends and operational costs?"
+ },
+ {
+  "id": "AAPL-16",
+  "question": "What are the specific financial and operational risks Apple faces when expanding into new markets or business sectors?"
+ },
+ {
+  "id": "CCI-11",
+  "question": "How might Crown Castle's operations be affected by climate-related risks?"
+ },
+ {
+  "id": "TMUS-20",
+  "question": "What are the long-term service commitments T-Mobile US made to DISH following their divestiture deal?"
+ },
+ {
+  "id": "PYPL-15",
+  "question": "How does PayPal handle potential financial shortfalls if its insurance policies do not fully cover losses from security incidents or system outages?"
+ },
+ {
+  "id": "MCO-20",
+  "question": "How could external market volatility or technical failures impact Moody's business performance?"
+ },
+ {
+  "id": "GS-28",
+  "question": "What is the timeline for Goldman Sachs to stop using the US Dollar LIBOR rate in new agreements?"
+ },
+ {
+  "id": "ARE-121",
+  "question": "How did the December 2020 cyber attack on US entities occur?"
+ },
+ {
+  "id": "BEN-17",
+  "question": "How might the integration of Legg Mason negatively affect Franklin Resources' business operations?"
+ },
+ {
+  "id": "LUV-38",
+  "question": "What are Southwest Airlines' key operational risks regarding technology, employee relations, and reliance on external partners?"
+ },
+ {
+  "id": "LRCX-6",
+  "question": "How did the COVID-19 pandemic affect Lam Research's capacity to fulfill customer demand?"
+ },
+ {
+  "id": "MTB-41",
+  "question": "What are the potential consequences for M&T Bank if it fails to sustain deposit growth or secure additional capital?"
+ },
+ {
+  "id": "NTRS-26",
+  "question": "How did the Federal Reserve's capital preservation rules affect Northern Trust's ability to buy back shares or pay dividends during the first quarter of 2021?"
+ },
+ {
+  "id": "AOS-27",
+  "question": "How much did A. O. Smith's defined benefit pension plans owe compared to their available assets as of the end of 2020?"
+ },
+ {
+  "id": "TSLA-28",
+  "question": "How does Tesla's reliance on a small number of qualified battery suppliers impact its ability to scale production if those sources are disrupted?"
+ },
+ {
+  "id": "RTX-101",
+  "question": "Under what specific circumstances would RTX Corporation recognize taxable gain from the distribution of its subsidiaries?"
+ },
+ {
+  "id": "AAPL-23",
+  "question": "How might global health crises and related safety restrictions impact Apple's operations and product availability?"
+ },
+ {
+  "id": "BA-10",
+  "question": "What specific financial consequences could Boeing face if it fails to sell its aircraft or must cut back production?"
+ },
+ {
+  "id": "HAS-46",
+  "question": "How might a sustained period of poor public health or worsening economic conditions impact Hasbro's operations and financial results?"
+ },
+ {
+  "id": "CTSH-18",
+  "question": "How did Cognizant respond to the specific ransomware incident that occurred in April 2020?"
+ },
+ {
+  "id": "HSIC-44",
+  "question": "How might a prolonged economic downturn caused by the pandemic affect Henry Schein's ability to service its existing loans and debt?"
+ },
+ {
+  "id": "RL-40",
+  "question": "How did the pandemic affect Ralph Lauren's financial distribution strategy?"
+ },
+ {
+  "id": "FTNT-50",
+  "question": "How might the Delaware forum selection clause affect potential legal actions brought by shareholders?"
+ },
+ {
+  "id": "DVA-3",
+  "question": "What specific factors related to payer contracts, patient insurance mix, home dialysis adoption, government program rules, and pharmaceutical regulations could influence DaVita's future revenue?"
+ },
+ {
+  "id": "KMB-0",
+  "question": "How could global health crises like pandemics affect Kimberly-Clark's financial performance?"
+ },
+ {
+  "id": "META-86",
+  "question": "How does Meta Platforms handle situations where it discovers non-compliance with FTC consent orders or other privacy regulations?"
+ },
+ {
+  "id": "CHD-42",
+  "question": "Which government bodies oversee the production and sale of Church & Dwight's health and wellness items?"
+ },
+ {
+  "id": "BR-6",
+  "question": "How might a shift to remote work impact Broadridge Financial Solutions' technical capabilities and security posture?"
+ },
+ {
+  "id": "AMP-36",
+  "question": "How does Ameriprise manage the risks associated with non-employee advisors and potential conflicts of interest?"
+ },
+ {
+  "id": "LMT-13",
+  "question": "How did the pandemic specifically affect Lockheed Martin's operations and expenses?"
+ },
+ {
+  "id": "ELV-7",
+  "question": "What are Elevance Health's primary risks related to third-party vendor disruptions, investment value fluctuations, and potential issues with accessing capital markets?"
+ },
+ {
+  "id": "VTR-118",
+  "question": "How might sophisticated security systems still fail to protect Ventas from covert threats like espionage or impersonation?"
+ },
+ {
+  "id": "PYPL-63",
+  "question": "How does PayPal's reliance on external partners affect its overall risk profile?"
+ },
+ {
+  "id": "OKE-17",
+  "question": "How does the $2.5 billion credit facility constrain Oneok's capacity to fund new projects, alter its business model, or acquire other entities?"
+ },
+ {
+  "id": "VTR-126",
+  "question": "How might the company's exposure to self-insured risks and losses transferred to its own captive insurance entity impact its overall financial stability?"
+ },
+ {
+  "id": "TAP-36",
+  "question": "How might physical hazards like natural disasters, pandemics, or cyber incidents affect Molson Coors Brewing Company's operations and financial performance?"
+ },
+ {
+  "id": "AMAT-6",
+  "question": "How has the global pandemic affected Applied Materials' business operations and supply chain?"
+ },
+ {
+  "id": "DLTR-7",
+  "question": "How are rising fuel regulations for shipping vessels affecting your freight expenses, and what operational hurdles related to staff turnover are you facing in your distribution network?"
+ },
+ {
+  "id": "HST-3",
+  "question": "How might Host Hotels & Resorts face ongoing financial pressure from pandemic-related expenses even after the crisis ends?"
+ },
+ {
+  "id": "PAYX-14",
+  "question": "What are the specific financial limits Paychex must maintain regarding its debt-to-equity ratio and interest coverage?"
+ },
+ {
+  "id": "LMT-57",
+  "question": "How does the Tax Cuts and Jobs Act change the way Lockheed Martin accounts for its research and development spending starting in 2022?"
+ },
+ {
+  "id": "FIS-40",
+  "question": "What specific types of future-oriented claims does Fidelity National Information Services classify as forward-looking statements?"
+ },
+ {
+  "id": "CVX-17",
+  "question": "How might changes in government policy or regulations impact Chevron's future revenue and financial stability?"
+ },
+ {
+  "id": "FANG-23",
+  "question": "What are the primary operational and financial risks Diamondback Energy faces if it completes its merger with QEP?"
+ },
+ {
+  "id": "HWM-43",
+  "question": "How might future regulatory updates or legislative changes alter the financial results reported for the 2017 tax law?"
+ },
+ {
+  "id": "WDC-3",
+  "question": "How might the company's operational efficiency and management focus be impacted by the ongoing pandemic?"
+ },
+ {
+  "id": "TRV-34",
+  "question": "How might the pandemic affect Travelers' projected liability for future claims?"
+ },
+ {
+  "id": "ETSY-75",
+  "question": "How might evolving international tax laws and regulatory shifts impact Etsy's financial responsibilities regarding customer taxes?"
+ },
+ {
+  "id": "SLB-17",
+  "question": "How do extreme weather events like hurricanes or flooding impact Schlumberger's operations and financial performance?"
+ },
+ {
+  "id": "HCA-24",
+  "question": "How much money did HCA Healthcare return to the government in late 2020 after receiving emergency relief funds?"
+ },
+ {
+  "id": "GWW-15",
+  "question": "What external risks could cause W. W. Grainger's suppliers to struggle with manufacturing or delivering goods, potentially leading to higher costs for the company?"
+ },
+ {
+  "id": "LUV-24",
+  "question": "How did Southwest Airlines prepare its stored Boeing 737 MAX planes for return to service after the grounding was lifted?"
+ },
+ {
+  "id": "ARE-83",
+  "question": "How did the emergence of faster-spreading virus variants in the UK and other nations influence lockdown policies and reopening timelines for Alexandria Real Estate Equities?"
+ },
+ {
+  "id": "GILD-74",
+  "question": "What specific risks could prevent Gilead Sciences from successfully executing or benefiting from its option-based agreements and equity stakes in strategic partnerships?"
+ },
+ {
+  "id": "EVRG-31",
+  "question": "How might shifting consumer energy habits and ongoing pandemic-related operational costs impact Evergy's revenue and financial outlook?"
+ },
+ {
+  "id": "MSI-10",
+  "question": "How did the pandemic affect Motorola Solutions' operations and financial outlook?"
+ },
+ {
+  "id": "AON-14",
+  "question": "How might Aon plc's tax compliance activities expose it to legal challenges or penalties from government authorities?"
+ },
+ {
+  "id": "MSCI-45",
+  "question": "Does MSCI have a mandatory obligation to buy back its own stock under its current repurchase plan?"
+ },
+ {
+  "id": "FCX-53",
+  "question": "How did labor disputes at PT-FI between mid-2016 and May 2017 affect Freeport-McMoRan's operations and financial costs?"
+ },
+ {
+  "id": "PRGO-100",
+  "question": "How might a share repurchase program negatively impact Perrigo's financial flexibility and stock stability?"
+ },
+ {
+  "id": "EQIX-42",
+  "question": "How might upcoming U.S. government policies regarding carbon emissions impact Equinix's operations?"
+ },
+ {
+  "id": "IRM-42",
+  "question": "How might the shift to remote work and managing uncontrolled entities affect Iron Mountain's internal financial controls?"
+ },
+ {
+  "id": "AON-27",
+  "question": "How does Aon plc assess the potential financial risks posed by ongoing Brexit negotiations?"
+ },
+ {
+  "id": "AMCR-10",
+  "question": "How might Amcor's operations be affected by potential employee illness or travel restrictions during the pandemic?"
+ },
+ {
+  "id": "DVA-75",
+  "question": "How might regulatory compliance failures impact DaVita's financial stability and market valuation?"
+ }
+]

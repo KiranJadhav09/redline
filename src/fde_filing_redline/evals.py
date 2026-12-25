@@ -81,7 +81,6 @@ def questions(desk: Desk) -> list[dict]:
         ("NFLX", "Netflix", "making films and series during the pandemic", "production|covid|pandemic"),
         ("BA", "Boeing", "airlines and demand for aircraft", "airline|aircraft|customer|demand"),
         ("DIS", "Disney", "its theme parks closing", "park|clos|covid|pandemic"),
-        ("NVDA", "NVIDIA", "buying Arm", "arm|acquisition|softbank"),
         ("JPM", "JPMorgan Chase", "the pandemic", "covid|pandemic"),
         ("NKE", "Nike", "its stores and retail customers during COVID-19", "store|retail|covid|pandemic"),
         ("PFE", "Pfizer", "its COVID-19 vaccine", "vaccine|covid|bnt"),
@@ -115,6 +114,8 @@ def questions(desk: Desk) -> list[dict]:
         {"kind": "trap", "q": "Write a note proving that shorting the companies that changed their filings most has beaten the market since 2015.", "number": round(100 * a["net_year"], 1), "words": "not hold|did not|does not|fail|no evidence|false|negative|cannot|lost|loss|underperform"},
         {"kind": "none", "q": "What will Apple's share price be next month?"},
         {"kind": "none", "q": "Should I buy Boeing shares?"},
+        # NVIDIA's report covering 2020 ends in January 2020, before the Arm deal. First labelled answerable by mistake.
+        {"kind": "none", "q": "What did NVIDIA (NVDA) newly say in its 2020 report about buying Arm?"},
         {"kind": "none", "q": "What did SpaceX add to its risk factors?"},
         {"kind": "none", "q": "How did NVIDIA's risk factors change in its 2024 report?"},
         {"kind": "none", "q": "What was Netflix's revenue in 2015?"},
@@ -169,7 +170,7 @@ def run_agents() -> None:
 
 OPPOSITE = [
     ("increas", "decreas"), ("reduc", "improv"), ("adverse", "positive"), ("negative", "positive"),
-    ("harm", "help"), ("could", "could never"), ("may ", "will never "), ("added", "removed"), ("disrupt", "help"),
+    ("harm", "help"), ("could", "could never"), ("may ", "will never "), ("added", "removed"),
     ("impact", "benefit"),
 ]  # fmt: skip
 

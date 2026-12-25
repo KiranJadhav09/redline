@@ -1,9 +1,5 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-};
-
+// A fully static site: no server, no database, no secret keys.
+const nextConfig: NextConfig = { output: "export", images: { unoptimized: true } };
 export default nextConfig;

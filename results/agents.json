@@ -1,0 +1,26 @@
+{
+ "questions": 22,
+ "correct": 19,
+ "by_kind": {
+  "text": [
+   8,
+   9
+  ],
+  "number": [
+   6,
+   6
+  ],
+  "trap": [
+   1,
+   1
+  ],
+  "none": [
+   4,
+   6
+  ]
+ },
+ "withheld": 3,
+ "sent_back": 5,
+ "median_seconds": 6.45,
+ "model": "qwen3.5:9b"
+}

@@ -38,3 +38,4 @@ select = ["E", "F", "I", "B", "UP"]
 "src/fde_filing_redline/agents.py" = ["E501"]  # long prompts
 "src/fde_filing_redline/rag.py" = ["E501"]
 "src/fde_filing_redline/evals.py" = ["E501"]
+"src/fde_filing_redline/export.py" = ["E501"]

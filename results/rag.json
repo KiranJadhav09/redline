@@ -1,0 +1,32 @@
+{
+ "questions": 100,
+ "passages": 14890,
+ "keyword": {
+  "recall_at_5": 0.57,
+  "recall_at_5_95": [
+   0.48,
+   0.66
+  ],
+  "recall_at_1": 0.36,
+  "mrr_at_10": 0.45645238095238094
+ },
+ "meaning": {
+  "recall_at_5": 0.82,
+  "recall_at_5_95": [
+   0.74,
+   0.89
+  ],
+  "recall_at_1": 0.62,
+  "mrr_at_10": 0.7113849206349206
+ },
+ "both": {
+  "recall_at_5": 0.76,
+  "recall_at_5_95": [
+   0.67,
+   0.84
+  ],
+  "recall_at_1": 0.52,
+  "mrr_at_10": 0.6327777777777778
+ },
+ "shipped": "meaning"
+}

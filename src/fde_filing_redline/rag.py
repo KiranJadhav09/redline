@@ -145,6 +145,10 @@ def build() -> None:
     m = pd.read_parquet(OUT / "members.parquet")
     day = pd.Timestamp("2020-12-31")
     m = m[m.has_prices & (m.start_date <= day) & ~(m.end_date <= day)].drop_duplicates("cik")
+    # Today's plain name where the company is still in the index, otherwise the name from the index history
+    today = pd.read_csv("data/raw/sp500_now.csv").set_index("Symbol").Security
+    today.index = today.index.str.replace(".", "-")
+    m["company"] = m.now.map(today).fillna(m.company).str.replace(r" \((Class \w|The)\)", "", regex=True)
     pair = pair.merge(m[["cik", "now", "company", "industry"]], on="cik")
     with ProcessPoolExecutor(8) as pool:
         res = list(pool.map(passages, zip(pair.cik, pair.text_old, pair.text, strict=True), chunksize=4))

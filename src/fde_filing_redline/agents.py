@@ -72,7 +72,7 @@ TOOLS = [
         "backtest_result",
         "Result of buying companies that changed least and shorting those that changed most.",
         ["period"],
-        period={"type": "string", "enum": ["2007-2014", "2015-2024"]},
+        period={"type": "string", "enum": ["2007 to 2014", "2015 onwards"]},
     ),
 ]
 
@@ -259,7 +259,7 @@ def run(desk: Desk, question: str) -> dict:
         answer, by = parse(msg.get("content", "")), "code"
         if answer is None:
             problems = ["Reply with the JSON format only."]
-        elif not steps:
+        elif not steps and not answer.get("cannot_answer"):
             problems = ["No tool was used."]
         else:
             # Numbers may come from a tool, a retrieved passage, or the question itself

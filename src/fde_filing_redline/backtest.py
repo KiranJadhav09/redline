@@ -161,7 +161,7 @@ def summarise(ls: pd.DataFrame, q: pd.DataFrame, p: pd.DataFrame, signal: str, f
 
 def main() -> None:
     RES.mkdir(exist_ok=True)
-    signals = pd.read_parquet(OUT / "signals.parquet")
+    signals = pd.read_parquet(OUT / "signals_v2.parquet")  # second run, see the plan
     members, px = pd.read_parquet(OUT / "members.parquet"), pd.read_parquet(OUT / "prices.parquet")
     p, fac = panel(signals, members, px), factors()
     assert (pd.to_datetime(p.filed) < p.ranked_on).all(), "a filing was used before it was public"

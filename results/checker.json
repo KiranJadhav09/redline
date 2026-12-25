@@ -1,0 +1,32 @@
+{
+ "undamaged": {
+  "tested": 28,
+  "stopped": 3,
+  "missed": []
+ },
+ "changed number": {
+  "tested": 14,
+  "stopped": 14,
+  "missed": []
+ },
+ "altered quote": {
+  "tested": 14,
+  "stopped": 14,
+  "missed": []
+ },
+ "wrong source": {
+  "tested": 14,
+  "stopped": 14,
+  "missed": []
+ },
+ "reversed meaning": {
+  "tested": 11,
+  "stopped": 7,
+  "missed": [
+   "Apple stated that the COVID-19 pandemic caused helpions to its manufacturing and supply chain, leading to temporary iPhone supply shortages.",
+   "Boeing stated that airlines have significantly improved capacity and may implement further reductions in the near future.",
+   "Boeing noted that these factors would benefit demand for both single-aisle and wide-body commercial aircraft.",
+   "Nike noted that decreased retail traffic resulted from store closures, improved operating hours, social distancing restrictions, and changes in consumer behavior."
+  ]
+ }
+}

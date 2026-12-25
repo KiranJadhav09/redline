@@ -1,0 +1,2111 @@
+[
+ {
+  "question": "What did Live Nation (LYV) newly say in its 2020 report about artists being willing or able to tour?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "artists willing or able to tour",
+     "ticker": "LYV"
+    },
+    "found": [
+     {
+      "id": "LYV-27",
+      "company": "Live Nation Entertainment"
+     },
+     {
+      "id": "LYV-1",
+      "company": "Live Nation Entertainment"
+     },
+     {
+      "id": "LYV-2",
+      "company": "Live Nation Entertainment"
+     },
+     {
+      "id": "LYV-7",
+      "company": "Live Nation Entertainment"
+     },
+     {
+      "id": "LYV-8",
+      "company": "Live Nation Entertainment"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Live Nation noted a potential decrease in artists' willingness to tour due to varying restrictions.",
+       "quotes": [
+        {
+         "id": "LYV-8",
+         "quote": "potential decreased willingness of artists to tour, or impracticability of touring due to varying restrictions from jurisdiction to jurisdiction"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Live Nation noted a potential decrease in artists' willingness to tour due to varying restrictions.",
+     "quotes": [
+      {
+       "id": "LYV-8",
+       "quote": "potential decreased willingness of artists to tour, or impracticability of touring due to varying restrictions from jurisdiction to jurisdiction"
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 6.4,
+  "passages": {
+   "LYV-27": {
+    "id": "LYV-27",
+    "company": "Live Nation Entertainment",
+    "text": "Live Nation as a tour sponsor will continue to use Tier 5 routes into the U.K. now including E.U. and E.E.A. musicians and crew on the sponsor\u2019s license. For tours in Europe, U.K. musicians\u2019 working arrangements will be subject to individual E.U. member states and bilateral agreements reached with the U.K. Government. In many member states the working arrangements will be the same or similar, such as in France and Germany. In others, there may be new requirements for the sponsor."
+   },
+   "LYV-1": {
+    "id": "LYV-1",
+    "company": "Live Nation Entertainment",
+    "text": "In mid-March 2020, as the unprecedented impact of the global COVID-19 pandemic became clearer, we ceased all Live Nation tours and closed our venues to support global efforts at social distancing and mitigating the spread of the virus, and to comply with restrictions put in place by various governmental entities. Other concert promoters, venue operators and sports leagues around the globe similarly shut down. Each of our segments-Concerts, Ticketing and Sponsorship & Advertising-depends on live music and sporting events in order to generate most of its revenue."
+   },
+   "LYV-2": {
+    "id": "LYV-2",
+    "company": "Live Nation Entertainment",
+    "text": "As of the date of this report, certain sports leagues have recommenced, but they have largely done so without fans or at greatly reduced capacity, and thus without the typical need for ticketing. There has also been extremely limited concert activity, largely outside of the United States, at reduced capacity. Until such time as fans are allowed at sporting events at capacity and concerts recommence in a meaningful way, our revenue will be minimal; the possibility exists that these circumstances might continue for a longer period of time than current expectations."
+   },
+   "LYV-7": {
+    "id": "LYV-7",
+    "company": "Live Nation Entertainment",
+    "text": "\u2022the increased risk of litigation in the current and future environment, such as pending lawsuits challenging aspects of the company\u2019s ticket refund policies and procedures; \u2022a reduction in the profitability of our operations when concerts resume, whether due to increased operating costs of complying with governmental restrictions or safety precautions and protocols voluntarily undertaken, such as the need to supply personal protective equipment or conduct health screenings at points of ingress, or due to a reduction in revenue arising from such precautions, such as the potential that venues may not be able to be filled to capacity due to spacing and social distancing limitations in place at such time;"
+   },
+   "LYV-8": {
+    "id": "LYV-8",
+    "company": "Live Nation Entertainment",
+    "text": "\u2022the impact on our workforce, including as a result of employee furloughs as part of our cost-savings initiatives, which may include loss of key personnel as furloughed employees find other employment or choose not to return to the company, lowered employee morale, inability to replace hourly/seasonal workforce, or loss of important subcontractors, all of which may negatively impact our ability to quickly capitalize on opportunities as pandemic restrictions are eased or to conduct our operations in the future; \u2022potential decreased willingness of artists to tour, or impracticability of touring due to varying restrictions from jurisdiction to jurisdiction, including the possibility that national or sub-national borders are closed to travel;"
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Apple (AAPL) newly say in its 2020 report about the COVID-19 pandemic and its supply chain?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "COVID-19 pandemic supply chain",
+     "ticker": "AAPL"
+    },
+    "found": [
+     {
+      "id": "AAPL-0",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-1",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-3",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-23",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-4",
+      "company": "Apple Inc."
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Apple stated that the COVID-19 pandemic caused disruptions to its manufacturing and supply chain, leading to temporary iPhone supply shortages.",
+       "quotes": [
+        {
+         "id": "AAPL-1",
+         "quote": "Following the initial outbreak of the virus, the Company experienced disruptions to its manufacturing, supply chain and logistical services provided by outsourcing partners, resulting in temporary iPhone supply shortages that affected sales worldwide."
+        }
+       ]
+      },
+      {
+       "text": "Apple noted that major public health issues like pandemics could affect the company due to their impact on the global economy and demand for consumer products.",
+       "quotes": [
+        {
+         "id": "AAPL-23",
+         "quote": "Major public health issues, including pandemics such as the COVID-19 pandemic, have adversely affected, and could in the future adversely affect, the Company due to their impact on the global economy and demand for consumer products."
+        }
+       ]
+      },
+      {
+       "text": "Apple mentioned that the pandemic could cause disruptions in its supply chain and sales channels, resulting in interruptions of product supply and delays in production.",
+       "quotes": [
+        {
+         "id": "AAPL-23",
+         "quote": "disruptions in the Company\u2019s supply chain and sales and distribution channels, resulting in interruptions of the supply of current products and delays in production ramps of new products."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Apple stated that the COVID-19 pandemic caused disruptions to its manufacturing and supply chain, leading to temporary iPhone supply shortages.",
+     "quotes": [
+      {
+       "id": "AAPL-1",
+       "quote": "Following the initial outbreak of the virus, the Company experienced disruptions to its manufacturing, supply chain and logistical services provided by outsourcing partners, resulting in temporary iPhone supply shortages that affected sales worldwide."
+      }
+     ]
+    },
+    {
+     "text": "Apple noted that major public health issues like pandemics could affect the company due to their impact on the global economy and demand for consumer products.",
+     "quotes": [
+      {
+       "id": "AAPL-23",
+       "quote": "Major public health issues, including pandemics such as the COVID-19 pandemic, have adversely affected, and could in the future adversely affect, the Company due to their impact on the global economy and demand for consumer products."
+      }
+     ]
+    },
+    {
+     "text": "Apple mentioned that the pandemic could cause disruptions in its supply chain and sales channels, resulting in interruptions of product supply and delays in production.",
+     "quotes": [
+      {
+       "id": "AAPL-23",
+       "quote": "disruptions in the Company\u2019s supply chain and sales and distribution channels, resulting in interruptions of the supply of current products and delays in production ramps of new products."
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 14.3,
+  "passages": {
+   "AAPL-0": {
+    "id": "AAPL-0",
+    "company": "Apple Inc.",
+    "text": "The Company\u2019s business, results of operations, financial condition and stock price have been adversely affected and could in the future be materially adversely affected by the COVID-19 pandemic. COVID-19 has spread rapidly throughout the world, prompting governments and businesses to take unprecedented measures in response. Such measures have included restrictions on travel and business operations, temporary closures of businesses, and quarantines and shelter-in-place orders. The COVID-19 pandemic has significantly curtailed global economic activity and caused significant volatility and disruption in global financial markets."
+   },
+   "AAPL-1": {
+    "id": "AAPL-1",
+    "company": "Apple Inc.",
+    "text": "The COVID-19 pandemic and the measures taken by many countries in response have adversely affected and could in the future materially adversely impact the Company\u2019s business, results of operations, financial condition and stock price. Following the initial outbreak of the virus, the Company experienced disruptions to its manufacturing, supply chain and logistical services provided by outsourcing partners, resulting in temporary iPhone supply shortages that affected sales worldwide. During the course of the pandemic, the Company\u2019s retail stores, as well as channel partner points of sale, have been temporarily closed at various times."
+   },
+   "AAPL-3": {
+    "id": "AAPL-3",
+    "company": "Apple Inc.",
+    "text": "The full extent of the impact of the COVID-19 pandemic on the Company\u2019s operational and financial performance is currently uncertain and will depend on many factors outside the Company\u2019s control, including, without limitation, the timing, extent, trajectory and duration of the pandemic, the development and availability of effective treatments and vaccines, the imposition of and compliance with protective public safety measures, and the impact of the pandemic on the global economy and demand for consumer products."
+   },
+   "AAPL-23": {
+    "id": "AAPL-23",
+    "company": "Apple Inc.",
+    "text": "Major public health issues, including pandemics such as the COVID-19 pandemic, have adversely affected, and could in the future adversely affect, the Company due to their impact on the global economy and demand for consumer products; the imposition of protective public safety measures, such as stringent employee travel restrictions and limitations on freight services and the movement of products between regions; and disruptions in the Company\u2019s supply chain and sales and distribution channels, resulting in interruptions of the supply of current products and delays in production ramps of new products."
+   },
+   "AAPL-4": {
+    "id": "AAPL-4",
+    "company": "Apple Inc.",
+    "text": "Additional future impacts on the Company may include, but are not limited to, material adverse effects on: demand for the Company\u2019s products and services; the Company\u2019s supply chain and sales and distribution channels; the Company\u2019s ability to execute its strategic plans; and the Company\u2019s profitability and cost structure. To the extent the COVID-19 pandemic adversely affects the Company\u2019s business, results of operations, financial condition and stock price, it may also have the effect of heightening many of the other risks described in this Part I, Item 1A of this Form 10-K."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Netflix (NFLX) newly say in its 2020 report about making films and series during the pandemic?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "making films and series during the pandemic",
+     "ticker": "NFLX"
+    },
+    "found": [
+     {
+      "id": "NFLX-4",
+      "company": "Netflix"
+     },
+     {
+      "id": "NFLX-2",
+      "company": "Netflix"
+     },
+     {
+      "id": "NFLX-0",
+      "company": "Netflix"
+     },
+     {
+      "id": "NFLX-6",
+      "company": "Netflix"
+     },
+     {
+      "id": "NFLX-1",
+      "company": "Netflix"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 1: Evidence lists disruptions but does not explicitly state the pandemic was the cause; 'caused' is an added causal link not present in the text."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Netflix stated that the pandemic caused disruptions to its original programming development, production, post-production, marketing, and distribution.",
+       "quotes": [
+        {
+         "id": "NFLX-4",
+         "quote": "disruptions or increased costs associated with our development, production, post-production, marketing and distribution of original programming."
+        }
+       ]
+      },
+      {
+       "text": "Netflix noted that while productions have resumed in many parts of the world, its ability to produce content remains affected by the pandemic.",
+       "quotes": [
+        {
+         "id": "NFLX-2",
+         "quote": "While we and our partners have resumed productions and related operations in many parts of the world, our ability to produce content remains affected by the pandemic."
+        }
+       ]
+      },
+      {
+       "text": "Netflix mentioned that international travel has been severely curtailed, causing disruption to its productions and those of third-party content suppliers.",
+       "quotes": [
+        {
+         "id": "NFLX-1",
+         "quote": "International travel has been severely curtailed and many of our productions continue to experience disruption, as are productions of our third-party content suppliers."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Netflix stated that disruptions or increased costs were associated with the development, production, post-production, marketing and distribution of original programming.",
+       "quotes": [
+        {
+         "id": "NFLX-4",
+         "quote": "disruptions or increased costs associated with our development, production, post-production, marketing and distribution of original programming."
+        }
+       ]
+      },
+      {
+       "text": "Netflix noted that while productions have resumed in many parts of the world, its ability to produce content remains affected by the pandemic.",
+       "quotes": [
+        {
+         "id": "NFLX-2",
+         "quote": "While we and our partners have resumed productions and related operations in many parts of the world, our ability to produce content remains affected by the pandemic."
+        }
+       ]
+      },
+      {
+       "text": "Netflix mentioned that international travel has been severely curtailed, causing disruption to its productions and those of third-party content suppliers.",
+       "quotes": [
+        {
+         "id": "NFLX-1",
+         "quote": "International travel has been severely curtailed and many of our productions continue to experience disruption, as are productions of our third-party content suppliers."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Netflix stated that disruptions or increased costs were associated with the development, production, post-production, marketing and distribution of original programming.",
+     "quotes": [
+      {
+       "id": "NFLX-4",
+       "quote": "disruptions or increased costs associated with our development, production, post-production, marketing and distribution of original programming."
+      }
+     ]
+    },
+    {
+     "text": "Netflix noted that while productions have resumed in many parts of the world, its ability to produce content remains affected by the pandemic.",
+     "quotes": [
+      {
+       "id": "NFLX-2",
+       "quote": "While we and our partners have resumed productions and related operations in many parts of the world, our ability to produce content remains affected by the pandemic."
+      }
+     ]
+    },
+    {
+     "text": "Netflix mentioned that international travel has been severely curtailed, causing disruption to its productions and those of third-party content suppliers.",
+     "quotes": [
+      {
+       "id": "NFLX-1",
+       "quote": "International travel has been severely curtailed and many of our productions continue to experience disruption, as are productions of our third-party content suppliers."
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 22.5,
+  "passages": {
+   "NFLX-4": {
+    "id": "NFLX-4",
+    "company": "Netflix",
+    "text": "The full extent to which the COVID-19 pandemic and the various responses to it impacts our business, operations and financial results will depend on numerous evolving factors that we may not be able to accurately predict, including: the duration and scope of the pandemic; governmental, business and individuals\u2019 actions that have been and continue to be taken in response to the pandemic; the availability and cost to access the capital markets; the effect on our customers and customer demand for and ability to pay for our services; disruptions or restrictions on our employees\u2019 ability to work and travel; and any stoppages, disruptions or increased costs associated with our development, production, post-production, marketing and distribution of original programming."
+   },
+   "NFLX-2": {
+    "id": "NFLX-2",
+    "company": "Netflix",
+    "text": "Other partners have similarly had their operations disrupted, including those partners that we use for our operations as well as development, production and post-production of content. While we and our partners have resumed productions and related operations in many parts of the world, our ability to produce content remains affected by the pandemic. To the extent the resulting economic disruption is severe, we could see some vendors go out of business, resulting in supply constraints and increased costs or delays to our productions."
+   },
+   "NFLX-0": {
+    "id": "NFLX-0",
+    "company": "Netflix",
+    "text": "Risks Related to Our Business The ongoing coronavirus (COVID-19) pandemic and the global attempt to contain it may harm our industry, business, results of operations and ability to raise additional capital. The global spread of the coronavirus (COVID-19) and the various attempts to contain it have created significant volatility, uncertainty and economic disruption. In an effort to contain COVID-19 or slow its spread, governments around the world have enacted various measures, some of which have been subsequently rescinded, modified or reinstated, including orders to close all businesses not deemed \u201cessential,\u201d isolate residents to their homes or places of residence, and practice social distancing."
+   },
+   "NFLX-6": {
+    "id": "NFLX-6",
+    "company": "Netflix",
+    "text": "We will continue to actively monitor the issues raised by the COVID-19 pandemic and may take further actions that alter our business operations, including content production, as may be required by federal, state, local or foreign authorities, or that we determine are in the best interests of our employees, customers, partners and stockholders. It is not clear what the potential effects any such alterations or modifications may have on our business, including the effects on our customers, suppliers or vendors, or on our financial results."
+   },
+   "NFLX-1": {
+    "id": "NFLX-1",
+    "company": "Netflix",
+    "text": "We anticipate that these actions and the global health crisis caused by COVID-19, including any resurgences, will continue to negatively impact business activity across the globe. In response to government mandates, health care advisories and otherwise responding to employee and vendor concerns, we have altered certain aspects of our operations. In an effort to protect the health and safety of our employees, our workforce has and continues to spend a significant amount of time working from home. International travel has been severely curtailed and many of our productions continue to experience disruption, as are productions of our third-party content suppliers."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Boeing (BA) newly say in its 2020 report about airlines and demand for aircraft?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "airlines and demand for aircraft",
+     "ticker": "BA"
+    },
+    "found": [
+     {
+      "id": "BA-9",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-14",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-20",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-11",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-13",
+      "company": "Boeing"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 1: Evidence states airlines implemented reductions; it does not state Boeing claimed these actions caused negative impacts to customers' revenue and earnings."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Boeing stated that airlines have significantly reduced capacity and implemented staffing reductions, causing negative impacts to customers' revenue and earnings.",
+       "quotes": [
+        {
+         "id": "BA-9",
+         "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future. Many airlines are also implementing significant reductions in staffing."
+        }
+       ]
+      },
+      {
+       "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+       "quotes": [
+        {
+         "id": "BA-14",
+         "quote": "Any of these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft, as well as for the services we provide to commercial airlines."
+        }
+       ]
+      },
+      {
+       "text": "Boeing mentioned that airlines may experience reduced demand due to public reluctance to travel.",
+       "quotes": [
+        {
+         "id": "BA-13",
+         "quote": "In addition, airlines may experience reduced demand due to reluctance by the flying public to travel due to travel restrictions and/or social distancing requirements."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Boeing stated that airlines have significantly reduced capacity and may implement further reductions in the near future.",
+       "quotes": [
+        {
+         "id": "BA-9",
+         "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future."
+        }
+       ]
+      },
+      {
+       "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+       "quotes": [
+        {
+         "id": "BA-14",
+         "quote": "Any of these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft, as well as for the services we provide to commercial airlines."
+        }
+       ]
+      },
+      {
+       "text": "Boeing mentioned that airlines may experience reduced demand due to public reluctance to travel.",
+       "quotes": [
+        {
+         "id": "BA-13",
+         "quote": "In addition, airlines may experience reduced demand due to reluctance by the flying public to travel due to travel restrictions and/or social distancing requirements."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Boeing stated that airlines have significantly reduced capacity and may implement further reductions in the near future.",
+     "quotes": [
+      {
+       "id": "BA-9",
+       "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future."
+      }
+     ]
+    },
+    {
+     "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+     "quotes": [
+      {
+       "id": "BA-14",
+       "quote": "Any of these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft, as well as for the services we provide to commercial airlines."
+      }
+     ]
+    },
+    {
+     "text": "Boeing mentioned that airlines may experience reduced demand due to public reluctance to travel.",
+     "quotes": [
+      {
+       "id": "BA-13",
+       "quote": "In addition, airlines may experience reduced demand due to reluctance by the flying public to travel due to travel restrictions and/or social distancing requirements."
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 22.0,
+  "passages": {
+   "BA-9": {
+    "id": "BA-9",
+    "company": "Boeing",
+    "text": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future. Many airlines are also implementing significant reductions in staffing. These capacity changes are causing, and are expected to continue to cause, negative impacts to our customers\u2019 revenue, earnings, and cash flow, and in some cases may threaten the future viability of some of our customers, potentially causing defaults within our customer financing portfolio, which was $2.0 billion as of December 31, 2020 and/or requiring us to remarket aircraft that have already been produced and/or are currently in backlog."
+   },
+   "BA-14": {
+    "id": "BA-14",
+    "company": "Boeing",
+    "text": "Any of these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft, as well as for the services we provide to commercial airlines. In addition, a lengthy period of reduced industry-wide demand for commercial aircraft would put additional pressure on our suppliers, resulting in increased procurement costs and/or additional supply chain disruption. To the extent that the COVID-19 pandemic or its aftermath further impacts demand for our products and services or impairs the viability of some of our customers and/or suppliers, our financial condition, results of operations, and cash flows could be adversely affected, and those impacts could be material."
+   },
+   "BA-20": {
+    "id": "BA-20",
+    "company": "Boeing",
+    "text": "In addition to the impact of COVID-19 described above, our Commercial Airplanes and Global Services businesses depend heavily on commercial airlines, and are subject to unique risks."
+   },
+   "BA-11": {
+    "id": "BA-11",
+    "company": "Boeing",
+    "text": "In addition, if 737 MAX aircraft in one or more jurisdictions remain grounded for an extended period of time, we may experience additional reductions to backlog and/or significant order cancellations. Additionally, we may experience fewer new orders and increased cancellations across all of our commercial airplane programs as a result of the COVID-19 pandemic and associated impacts on demand. Our customers may also lack sufficient liquidity to purchase new aircraft due to impacts from the pandemic."
+   },
+   "BA-13": {
+    "id": "BA-13",
+    "company": "Boeing",
+    "text": "In addition, airlines may experience reduced demand due to reluctance by the flying public to travel due to travel restrictions and/or social distancing requirements. As a result, there is significant uncertainty with respect to when commercial air traffic levels will begin to recover, and whether and at what point capacity will return to and/or exceed pre-COVID-19 levels. The COVID-19 pandemic also has increased, and its aftermath is also expected to continue to increase, uncertainty with respect to global trade volumes, which could put negative pressure on cargo traffic levels."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Disney (DIS) newly say in its 2020 report about its theme parks closing?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "theme parks closing",
+     "ticker": "DIS"
+    },
+    "found": [
+     {
+      "id": "DIS-1",
+      "company": "Walt Disney Company"
+     },
+     {
+      "id": "DIS-4",
+      "company": "Walt Disney Company"
+     },
+     {
+      "id": "DIS-11",
+      "company": "Walt Disney Company"
+     },
+     {
+      "id": "DIS-10",
+      "company": "Walt Disney Company"
+     },
+     {
+      "id": "DIS-35",
+      "company": "Walt Disney Company"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Disney stated that its theme parks were closed or operating at significantly reduced capacity for a significant portion of the year.",
+       "quotes": [
+        {
+         "id": "DIS-1",
+         "quote": "Our theme parks were closed or operating at significantly reduced capacity for a significant portion of the year"
+        }
+       ]
+      },
+      {
+       "text": "Disney noted that some of its parks have closed again due to government mandates or guidance following their initial reopening.",
+       "quotes": [
+        {
+         "id": "DIS-4",
+         "quote": "For example, some of our parks have closed due to government mandates or guidance following their initial reopening."
+        }
+       ]
+      },
+      {
+       "text": "Disney mentioned that after Hong Kong Disneyland Resort reopened in June 2020, it closed again in July 2020.",
+       "quotes": [
+        {
+         "id": "DIS-11",
+         "quote": "For example, after Hong Kong Disneyland Resort reopened in June 2020, it closed again in July 2020"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Disney stated that its theme parks were closed or operating at significantly reduced capacity for a significant portion of the year.",
+     "quotes": [
+      {
+       "id": "DIS-1",
+       "quote": "Our theme parks were closed or operating at significantly reduced capacity for a significant portion of the year"
+      }
+     ]
+    },
+    {
+     "text": "Disney noted that some of its parks have closed again due to government mandates or guidance following their initial reopening.",
+     "quotes": [
+      {
+       "id": "DIS-4",
+       "quote": "For example, some of our parks have closed due to government mandates or guidance following their initial reopening."
+      }
+     ]
+    },
+    {
+     "text": "Disney mentioned that after Hong Kong Disneyland Resort reopened in June 2020, it closed again in July 2020.",
+     "quotes": [
+      {
+       "id": "DIS-11",
+       "quote": "For example, after Hong Kong Disneyland Resort reopened in June 2020, it closed again in July 2020"
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 9.6,
+  "passages": {
+   "DIS-1": {
+    "id": "DIS-1",
+    "company": "Walt Disney Company",
+    "text": "Our theme parks were closed or operating at significantly reduced capacity for a significant portion of the year, cruise ship sailings, guided tours and stage play performances were suspended since late in the second quarter, and retail stores were closed for a significant portion of the year. In addition, we have delayed or, in some instances shortened or cancelled, theatrical releases and have experienced adverse impacts on advertising sales and on our merchandise licensing business. Many of our businesses have been closed or suspended consistent with government mandates or guidance."
+   },
+   "DIS-4": {
+    "id": "DIS-4",
+    "company": "Walt Disney Company",
+    "text": "Some of our businesses remain closed and those that are open are operating subject to restrictions and increased expenses. These and other impacts of COVID-19 on our businesses will continue for an unknown length of time. COVID-19 impacts that have subsided may again impact our businesses in the future and new impacts may emerge, particularly given the rise of COVID-19 cases following the end of fiscal 2020. For example, some of our parks have closed due to government mandates or guidance following their initial reopening."
+   },
+   "DIS-11": {
+    "id": "DIS-11",
+    "company": "Walt Disney Company",
+    "text": "For example, after Hong Kong Disneyland Resort reopened in June 2020, it closed again in July 2020 and Disneyland Paris opened July 2020 and closed again in October 2020. Some of our businesses have not yet been permitted to open, such as Disneyland Resort and our cruise business. Some of our employees who returned to work have been refurloughed. Our operations could be negatively impacted by a significant COVID-19 outbreak impacting our employees, customers or others interacting with our businesses, including our supply chain. In fiscal year 2020, we operated at a net loss."
+   },
+   "DIS-10": {
+    "id": "DIS-10",
+    "company": "Walt Disney Company",
+    "text": "Even our operations that were not suspended or that have resumed continue to be adversely impacted by government mandated restrictions (such as density limitations and travel restrictions); measures we voluntarily implement; measures we are contractually obligated to implement; the distancing practices and health concerns of consumers, talent and production workers; and logistical limitations. Upon reopening our parks and resorts business we have seen lower demand. Geographic variation in government requirements and ongoing changes to restrictions have disrupted and could further disrupt our businesses, including our production operations. Our operations could be suspended or re-suspended by government action or otherwise in the future."
+   },
+   "DIS-35": {
+    "id": "DIS-35",
+    "company": "Walt Disney Company",
+    "text": "Peak attendance and resort occupancy generally occur during the summer months when school vacations occur and during early winter and spring holiday periods. Our parks, resorts, stores and experiences are operating at diminished capacity or closed during these periods as a result of COVID-19. In addition, licensing revenues fluctuate with the timing and performance of our theatrical releases and cable programming broadcasts, many of which have been delayed, canceled or modified."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did NVIDIA (NVDA) newly say in its 2020 report about buying Arm?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "buying Arm",
+     "ticker": "NVDA"
+    },
+    "found": [
+     {
+      "id": "NVDA-4",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-7",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-5",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-0",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-6",
+      "company": "Nvidia"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "cannot_answer",
+  "answer": {
+   "cannot_answer": true,
+   "claims": [
+    {
+     "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 4.0,
+  "passages": {
+   "NVDA-4": {
+    "id": "NVDA-4",
+    "company": "Nvidia",
+    "text": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors. In the future, these partners may decide to purchase fewer products than they did in the past, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way, particularly because: \u2022 most of our sales are made on a purchase order basis, which permits our customers to cancel, change or delay product purchase commitments with little or no notice to us and without penalty;"
+   },
+   "NVDA-7": {
+    "id": "NVDA-7",
+    "company": "Nvidia",
+    "text": "In March 2019, we announced our agreement to acquire Mellanox for approximately $6.9 billion. The Mellanox acquisition and other past or future acquisitions or investments involve significant challenges and risks, and could impair our ability to grow our business, develop new products or sell our products, and ultimately could have a negative impact on our growth or our financial results."
+   },
+   "NVDA-5": {
+    "id": "NVDA-5",
+    "company": "Nvidia",
+    "text": "\u2022 our partners may develop their own solutions; \u2022 our customers may purchase products from our competitors; or \u2022 our partners may discontinue sales or lose market share in the markets for which they purchase our products. We could also be restricted from selling our products or providing our technology and services due to U.S. trade restrictions. The loss of any of our large customers, a significant reduction in purchases by them, or our inability to sell to a customer due to U.S. trade restrictions would likely harm our financial condition and results of operations, and any difficulties in collecting accounts receivable could harm our operating results and financial condition."
+   },
+   "NVDA-0": {
+    "id": "NVDA-0",
+    "company": "Nvidia",
+    "text": "\u2022 a limited number of suppliers, including foundries, assembly and test providers, and memory manufacturers;"
+   },
+   "NVDA-6": {
+    "id": "NVDA-6",
+    "company": "Nvidia",
+    "text": "We maintain an allowance for doubtful accounts for estimated losses resulting from the inability of certain of our customers to make required payments and obtain credit insurance over the purchasing credit extended to these customers. In the future, we may have to record additional provisions or write-offs and/or defer revenue on certain sales transactions, which could negatively impact our financial results, and we may not be able to acquire credit insurance on the credit we extend to these customers or in amounts that we deem sufficient."
+   }
+  },
+  "kind": "text",
+  "correct": false
+ },
+ {
+  "question": "What did JPMorgan Chase (JPM) newly say in its 2020 report about the pandemic?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "pandemic",
+     "ticker": "JPM"
+    },
+    "found": [
+     {
+      "id": "JPM-10",
+      "company": "JPMorgan Chase"
+     },
+     {
+      "id": "JPM-11",
+      "company": "JPMorgan Chase"
+     },
+     {
+      "id": "JPM-14",
+      "company": "JPMorgan Chase"
+     },
+     {
+      "id": "JPM-62",
+      "company": "JPMorgan Chase"
+     },
+     {
+      "id": "JPM-31",
+      "company": "JPMorgan Chase"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "JPMorgan Chase added a new risk factor about the COVID-19 pandemic and its severe impacts on global economic conditions.",
+       "quotes": [
+        {
+         "id": "JPM-10",
+         "quote": "The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions"
+        }
+       ]
+      },
+      {
+       "text": "The company noted that the pandemic could lead to a reduction in demand for its products and services, resulting in lower revenue.",
+       "quotes": [
+        {
+         "id": "JPM-11",
+         "quote": "reduction in demand for certain products and services from JPMorgan Chase's clients and customers, resulting in lower revenue"
+        }
+       ]
+      },
+      {
+       "text": "JPMorgan Chase stated that the negative effects of the pandemic on its businesses depend on future developments that are highly uncertain.",
+       "quotes": [
+        {
+         "id": "JPM-14",
+         "quote": "The extent to which the COVID-19 pandemic negatively affects JPMorgan Chase's businesses, results of operations and financial condition, as well as its regulatory capital and liquidity ratios, will depend on future developments that are highly uncertain"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "JPMorgan Chase added a new risk factor about the COVID-19 pandemic and its severe impacts on global economic conditions.",
+     "quotes": [
+      {
+       "id": "JPM-10",
+       "quote": "The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions"
+      }
+     ]
+    },
+    {
+     "text": "The company noted that the pandemic could lead to a reduction in demand for its products and services, resulting in lower revenue.",
+     "quotes": [
+      {
+       "id": "JPM-11",
+       "quote": "reduction in demand for certain products and services from JPMorgan Chase's clients and customers, resulting in lower revenue"
+      }
+     ]
+    },
+    {
+     "text": "JPMorgan Chase stated that the negative effects of the pandemic on its businesses depend on future developments that are highly uncertain.",
+     "quotes": [
+      {
+       "id": "JPM-14",
+       "quote": "The extent to which the COVID-19 pandemic negatively affects JPMorgan Chase's businesses, results of operations and financial condition, as well as its regulatory capital and liquidity ratios, will depend on future developments that are highly uncertain"
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 11.5,
+  "passages": {
+   "JPM-10": {
+    "id": "JPM-10",
+    "company": "JPMorgan Chase",
+    "text": "On March 11, 2020, the World Health Organization declared the outbreak of a strain of novel coronavirus disease, COVID-19, to be a global pandemic. The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions, including: \u2022significant disruption and volatility in the financial markets \u2022significant disruption of global supply chains, and \u2022closures of many businesses, leading to loss of revenues and increased unemployment."
+   },
+   "JPM-11": {
+    "id": "JPM-11",
+    "company": "JPMorgan Chase",
+    "text": "A prolongation or worsening of the pandemic, or the emergence of other diseases that give rise to similar effects, could deepen the adverse impact on the global economy. The adverse economic conditions caused by the pandemic have had a negative impact on certain of JPMorgan Chase\u2019s businesses and results of operations, including: \u2022reduction in demand for certain products and services from JPMorgan Chase\u2019s clients and customers, resulting in lower revenue, and \u2022increases in the allowance for credit losses."
+   },
+   "JPM-14": {
+    "id": "JPM-14",
+    "company": "JPMorgan Chase",
+    "text": "The extent to which the COVID-19 pandemic negatively affects JPMorgan Chase\u2019s businesses, results of operations and financial condition, as well as its regulatory capital and liquidity ratios, will depend on future developments that are highly uncertain and cannot be predicted, including the ultimate scope and duration of the pandemic, the effectiveness of vaccination programs and actions taken by governmental authorities and other third parties in response to the pandemic. Those negative effects, including the possible recognition of charge-offs, may be delayed Part I because of the impact of prior and potential future government stimulus actions or payment assistance provided to clients and customers."
+   },
+   "JPM-62": {
+    "id": "JPM-62",
+    "company": "JPMorgan Chase",
+    "text": "Further, should emergency or catastrophic events such as severe or abnormal weather conditions or health emergencies, the spread of infectious diseases or pandemics become more chronic, the disruptive effects of those events on JPMorgan Chase\u2019s business and operations, and on its clients, customers, counterparties and employees, could become more significant and long-lasting."
+   },
+   "JPM-31": {
+    "id": "JPM-31",
+    "company": "JPMorgan Chase",
+    "text": "In addition, the COVID-19 pandemic and EU and U.K. government responses to the pandemic, including travel restrictions and lock-downs, have introduced delays and uncertainties into JPMorgan Chase\u2019s implementation of its plans for maintaining continuity of service for its clients."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Nike (NKE) newly say in its 2020 report about its stores and retail customers during COVID-19?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "stores retail customers COVID-19",
+     "ticker": "NKE"
+    },
+    "found": [
+     {
+      "id": "NKE-8",
+      "company": "Nike, Inc."
+     },
+     {
+      "id": "NKE-1",
+      "company": "Nike, Inc."
+     },
+     {
+      "id": "NKE-0",
+      "company": "Nike, Inc."
+     },
+     {
+      "id": "NKE-2",
+      "company": "Nike, Inc."
+     },
+     {
+      "id": "NKE-37",
+      "company": "Nike, Inc."
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 2: Evidence specifies disruption in 'financial markets' generally, not the specific '2020 FORM 10-K 8 financial markets' mentioned in the claim."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Nike noted that decreased retail traffic resulted from store closures, reduced operating hours, social distancing restrictions, and changes in consumer behavior.",
+       "quotes": [
+        {
+         "id": "NKE-2",
+         "quote": "Decreased retail traffic as a result of store closures, reduced operating hours, social distancing restrictions and/or changes in consumer behavior;"
+        }
+       ]
+      },
+      {
+       "text": "Nike stated that the pandemic caused business slowdown or shutdown in affected areas and significant disruption in financial markets.",
+       "quotes": [
+        {
+         "id": "NKE-0",
+         "quote": "To date, this pandemic and preventative measures taken to contain or mitigate the pandemic have caused, and are expected to continue to cause, business slowdown or shutdown in affected areas and significant disruption in the 2020 FORM 10-K 8 financial markets, both globally and in the United States."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 2: Evidence specifies disruption in 'financial markets' generally, not the specific '2020 FORM 10-K 8 financial markets' mentioned in the claim."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Nike noted that decreased retail traffic resulted from store closures, reduced operating hours, social distancing restrictions, and changes in consumer behavior.",
+       "quotes": [
+        {
+         "id": "NKE-2",
+         "quote": "Decreased retail traffic as a result of store closures, reduced operating hours, social distancing restrictions and/or changes in consumer behavior;"
+        }
+       ]
+      },
+      {
+       "text": "Nike stated that the pandemic caused business slowdown or shutdown in affected areas and significant disruption in financial markets.",
+       "quotes": [
+        {
+         "id": "NKE-0",
+         "quote": "To date, this pandemic and preventative measures taken to contain or mitigate the pandemic have caused, and are expected to continue to cause, business slowdown or shutdown in affected areas and significant disruption in the 2020 FORM 10-K 8 financial markets, both globally and in the United States."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Nike noted that decreased retail traffic resulted from store closures, reduced operating hours, social distancing restrictions, and changes in consumer behavior.",
+     "quotes": [
+      {
+       "id": "NKE-2",
+       "quote": "Decreased retail traffic as a result of store closures, reduced operating hours, social distancing restrictions and/or changes in consumer behavior;"
+      }
+     ]
+    }
+   ]
+  },
+  "removed": 1,
+  "seconds": 18.2,
+  "passages": {
+   "NKE-8": {
+    "id": "NKE-8",
+    "company": "Nike, Inc.",
+    "text": "Even in those regions where we are beginning to experience business recovery should those regions fail to fully contain COVID-19 or suffer a COVID-19 relapse, those markets may not recover as quickly or at all, which could have a material adverse effect on our business and results of operations. The pandemic may also affect our business, operations or financial condition in a manner that is not presently known to us or that we currently do not consider to present significant risks. In addition, the impact of COVID-19 may also exacerbate other risks discussed in this Item 1A. Risk Factors, any of which could have a material effect on us."
+   },
+   "NKE-1": {
+    "id": "NKE-1",
+    "company": "Nike, Inc.",
+    "text": "These events have led to and could continue to lead to a decline in discretionary spending by consumers, and in turn materially impact, our business, sales, financial condition and results of operations. We have experienced a negative impact on our sales, operations and financial results, and we cannot predict the degree to, or the time period over, which our sales, operations and financial results will continue to be affected by the pandemic and preventative measures. Risks presented by the COVID-19 pandemic include, but are not limited to: \u2022 Deterioration in economic conditions in the United States and globally;"
+   },
+   "NKE-0": {
+    "id": "NKE-0",
+    "company": "Nike, Inc.",
+    "text": "Our financial condition and results of operations have been and are expected to continue to be adversely affected by the coronavirus pandemic. A novel strain of coronavirus (COVID-19) was first identified in Wuhan, China in December 2019, and subsequently declared a pandemic by the World Health Organization. To date, this pandemic and preventative measures taken to contain or mitigate the pandemic have caused, and are expected to continue to cause, business slowdown or shutdown in affected areas and significant disruption in the 2020 FORM 10-K 8 financial markets, both globally and in the United States."
+   },
+   "NKE-2": {
+    "id": "NKE-2",
+    "company": "Nike, Inc.",
+    "text": "\u2022 Reduced consumer demand for our products as consumers seek to reduce or delay discretionary spending in response to the impacts of COVID-19, including as a result of a rise in unemployment rates and diminished consumer confidence; \u2022 Cancellation or postponement of sports seasons and sporting events in multiple countries, including in the United States, and bans on large public gatherings, which have reduced consumer spending on our products and could impact the effectiveness of our arrangements with key endorsers; \u2022 Decreased retail traffic as a result of store closures, reduced operating hours, social distancing restrictions and/or changes in consumer behavior;"
+   },
+   "NKE-37": {
+    "id": "NKE-37",
+    "company": "Nike, Inc.",
+    "text": "The market shares of these retailers may increase through acquisitions and construction of additional stores and investments in digital capacity, and as a result of attrition as struggling retailers exit the market. Consolidation of our retailers will concentrate our credit risk with a smaller set of retailers, any of whom may experience declining sales or a shortage of liquidity, including as a result of the COVID-19 pandemic."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What did Marriott (MAR) newly say in its 2020 report about travel falling?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "travel falling",
+     "ticker": "MAR"
+    },
+    "found": [
+     {
+      "id": "MAR-4",
+      "company": "Marriott International"
+     },
+     {
+      "id": "MAR-0",
+      "company": "Marriott International"
+     },
+     {
+      "id": "MAR-3",
+      "company": "Marriott International"
+     },
+     {
+      "id": "MAR-41",
+      "company": "Marriott International"
+     },
+     {
+      "id": "MAR-1",
+      "company": "Marriott International"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 1: Evidence mentions 'impact' but does not explicitly state it is 'difficult to predict'; the claim adds a specific attribute not present in the text."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Marriott stated that the pandemic's impact on travel demand is difficult to predict.",
+       "quotes": [
+        {
+         "id": "MAR-4",
+         "quote": "its short and longer-term impact on the demand for travel, transient and group business"
+        }
+       ]
+      },
+      {
+       "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
+       "quotes": [
+        {
+         "id": "MAR-3",
+         "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 1: Evidence cites 'impact on the demand' generally, not specifically 'travel demand', and does not mention 'evolving factors' or a dependency on them."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Marriott stated that the pandemic's impact on travel demand depends on numerous evolving factors.",
+       "quotes": [
+        {
+         "id": "MAR-4",
+         "quote": "its short and longer-term impact on the demand for travel, transient and group business"
+        }
+       ]
+      },
+      {
+       "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
+       "quotes": [
+        {
+         "id": "MAR-3",
+         "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
+     "quotes": [
+      {
+       "id": "MAR-3",
+       "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
+      }
+     ]
+    }
+   ]
+  },
+  "removed": 1,
+  "seconds": 18.9,
+  "passages": {
+   "MAR-4": {
+    "id": "MAR-4",
+    "company": "Marriott International",
+    "text": "COVID-19\u2019s impact on global and regional economies and economic activity, including the duration and magnitude of its impact on unemployment rates and consumer discretionary spending; its short and longer-term impact on the demand for travel, transient and group business, and levels of consumer confidence; the ability of our owners and franchisees to successfully navigate the impacts of COVID-19; and how quickly economies, travel activity, and demand for lodging recovers after the pandemic subsides."
+   },
+   "MAR-0": {
+    "id": "MAR-0",
+    "company": "Marriott International",
+    "text": "The events and consequences discussed in these risk factors could, in circumstances we may or may not be able to accurately predict, recognize, or control, have a material adverse effect on our business, liquidity, financial condition, and results of operations."
+   },
+   "MAR-3": {
+    "id": "MAR-3",
+    "company": "Marriott International",
+    "text": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms, which has and will continue to impact our business, operations, and financial results. The extent to which COVID-19 impacts our business, operations, and financial results will depend on the factors described above and numerous other evolving factors that we may not be able to accurately predict or assess, including the duration and scope of COVID-19; the availability and distribution of effective vaccines or treatments;"
+   },
+   "MAR-41": {
+    "id": "MAR-41",
+    "company": "Marriott International",
+    "text": "The impact of COVID-19 on the hospitality industry, and actions that we and others in the hospitality industry have taken and may take in the future with respect to our associates and executives in response to COVID-19, may adversely affect our ability to attract and retain associates and executives in the future. Risks relating to natural or man-made disasters, contagious disease, violence, or war have reduced the demand for lodging, which has adversely affected our revenues."
+   },
+   "MAR-1": {
+    "id": "MAR-1",
+    "company": "Marriott International",
+    "text": "Risks Relating to COVID-19 COVID-19 has had a material detrimental impact on our business and financial results, and such impact could continue and may worsen for an unknown period of time."
+   }
+  },
+  "kind": "text",
+  "correct": true
+ },
+ {
+  "question": "What percentage of the words in Apple Inc.'s (AAPL) 2020 risk factors were new?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "company_change",
+    "args": {
+     "ticker": "AAPL"
+    },
+    "found": [
+     {
+      "id": "AAPL-1",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-21",
+      "company": "Apple Inc."
+     },
+     {
+      "id": "AAPL-0",
+      "company": "Apple Inc."
+     }
+    ],
+    "facts": {
+     "company": "Apple Inc.",
+     "percent_of_words_new": 11.5,
+     "rank_by_change": 294,
+     "companies_ranked": 372,
+     "words_2019": 8078,
+     "words_2020": 8964
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Apple Inc.'s 2020 risk factors had 11.5% of words that were new compared to 2019.",
+       "quotes": []
+      },
+      {
+       "text": "The total word count increased from 8078 words in 2019 to 8964 words in 2020.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Apple Inc.'s 2020 risk factors had 11.5% of words that were new compared to 2019.",
+     "quotes": []
+    },
+    {
+     "text": "The total word count increased from 8078 words in 2019 to 8964 words in 2020.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 7.8,
+  "passages": {
+   "AAPL-1": {
+    "id": "AAPL-1",
+    "company": "Apple Inc.",
+    "text": "The COVID-19 pandemic and the measures taken by many countries in response have adversely affected and could in the future materially adversely impact the Company\u2019s business, results of operations, financial condition and stock price. Following the initial outbreak of the virus, the Company experienced disruptions to its manufacturing, supply chain and logistical services provided by outsourcing partners, resulting in temporary iPhone supply shortages that affected sales worldwide. During the course of the pandemic, the Company\u2019s retail stores, as well as channel partner points of sale, have been temporarily closed at various times."
+   },
+   "AAPL-21": {
+    "id": "AAPL-21",
+    "company": "Apple Inc.",
+    "text": "Countries may also adopt other measures, such as controls on imports or exports of goods, technology or data, that could adversely impact the Company\u2019s operations and supply chain and limit the Company\u2019s ability to offer its products and services as designed. These measures can require the Company to take various actions, including change suppliers, restructure business relationships, and stop offering third-party applications on its platforms. Changing the Company\u2019s operations in accordance with new or changed trade restrictions may be expensive, time-consuming, disruptive to the Company\u2019s operations and distracting to management."
+   },
+   "AAPL-0": {
+    "id": "AAPL-0",
+    "company": "Apple Inc.",
+    "text": "The Company\u2019s business, results of operations, financial condition and stock price have been adversely affected and could in the future be materially adversely affected by the COVID-19 pandemic. COVID-19 has spread rapidly throughout the world, prompting governments and businesses to take unprecedented measures in response. Such measures have included restrictions on travel and business operations, temporary closures of businesses, and quarantines and shelter-in-place orders. The COVID-19 pandemic has significantly curtailed global economic activity and caused significant volatility and disruption in global financial markets."
+   }
+  },
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "What percentage of the words in Coca-Cola Company's (KO) 2020 risk factors were new?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "company_change",
+    "args": {
+     "ticker": "KO"
+    },
+    "found": [
+     {
+      "id": "KO-6",
+      "company": "Coca-Cola Company"
+     },
+     {
+      "id": "KO-24",
+      "company": "Coca-Cola Company"
+     },
+     {
+      "id": "KO-34",
+      "company": "Coca-Cola Company"
+     }
+    ],
+    "facts": {
+     "company": "Coca-Cola Company",
+     "percent_of_words_new": 18.1,
+     "rank_by_change": 179,
+     "companies_ranked": 372,
+     "words_2019": 11168,
+     "words_2020": 12554
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "18.1% of the words in Coca-Cola Company's 2020 risk factors were new.",
+       "quotes": []
+      },
+      {
+       "text": "The company had 11,168 words in 2019 and 12,554 words in 2020.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "18.1% of the words in Coca-Cola Company's 2020 risk factors were new.",
+     "quotes": []
+    },
+    {
+     "text": "The company had 11,168 words in 2019 and 12,554 words in 2020.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 6.2,
+  "passages": {
+   "KO-6": {
+    "id": "KO-6",
+    "company": "Coca-Cola Company",
+    "text": "These actions include focusing investments on a defined growth portfolio by prioritizing brands best positioned for consumer reach; streamlining the innovation pipeline through initiatives that are scalable regionally or globally, as well as maintaining a disciplined approach to local experimentation; refreshing our marketing approach, with a focus on improving our marketing investment effectiveness and efficiency; and investing in new capabilities to capitalize on emerging shifts in consumer behaviors that we anticipate may last beyond this crisis. These actions, which may require substantial additional investment of management time and financial resources, may not be sufficient to accomplish our goals. \u2022We have experienced temporary disruptions in certain of our concentrate production operations."
+   },
+   "KO-24": {
+    "id": "KO-24",
+    "company": "Coca-Cola Company",
+    "text": "Such endeavors may also involve significant risks and uncertainties, including distraction of management from current operations, greater than expected liabilities and expenses, inadequate return on capital, exposure to additional regulations and reliance on the performance of third parties. If we become subject to additional government regulations, including alcohol regulations related to licensing, trade and pricing practices, labeling, advertising, promotion and marketing practices, and relationships with distributors, we may become exposed to the risk of increased compliance costs and disruption to our core business. RISKS RELATED TO CONSUMER DEMAND FOR OUR PRODUCTS Obesity and other health-related concerns may reduce demand for some of our products."
+   },
+   "KO-34": {
+    "id": "KO-34",
+    "company": "Coca-Cola Company",
+    "text": "In connection with our long-term strategic planning, in 2020 a cross-functional, networked team reviewed the Company's total portfolio, earmarking thriving global, regional and local brands with track records of sequential and incremental growth. Following this exercise, the Company expects to offer a portfolio of approximately 200 master brands, an approximate 50 percent reduction from the current number. The portfolio optimization is intended to free up resources to invest in growing trademarks and better position the Company to nurture promising local innovations, and graduate regional wins to the global stage. If we are unsuccessful in implementing this portfolio optimization, our long-term growth may be adversely affected."
+   }
+  },
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "Which company changed its risk factors the most, and by how much?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "rank_companies",
+    "args": {
+     "order": "most"
+    },
+    "found": [],
+    "facts": [
+     {
+      "ticker": "MCK",
+      "company": "McKesson",
+      "percent_of_words_new": 72.8
+     },
+     {
+      "ticker": "RTX",
+      "company": "RTX Corporation",
+      "percent_of_words_new": 60.8
+     },
+     {
+      "ticker": "HSIC",
+      "company": "Henry Schein",
+      "percent_of_words_new": 55.9
+     },
+     {
+      "ticker": "VTR",
+      "company": "Ventas",
+      "percent_of_words_new": 51.0
+     },
+     {
+      "ticker": "RCL",
+      "company": "Royal Caribbean Group",
+      "percent_of_words_new": 50.5
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "McKesson changed its risk factors the most with 72.8% of new words.",
+       "quotes": []
+      },
+      {
+       "text": "RTX Corporation was second with 60.8% of new words.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "McKesson changed its risk factors the most with 72.8% of new words.",
+     "quotes": []
+    },
+    {
+     "text": "RTX Corporation was second with 60.8% of new words.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 6.4,
+  "passages": {},
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "Which company changed its risk factors the least, and by how much?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "rank_companies",
+    "args": {
+     "order": "least"
+    },
+    "found": [],
+    "facts": [
+     {
+      "ticker": "FFIV",
+      "company": "F5, Inc.",
+      "percent_of_words_new": 2.7
+     },
+     {
+      "ticker": "NEE",
+      "company": "NextEra Energy",
+      "percent_of_words_new": 3.4
+     },
+     {
+      "ticker": "BRK-B",
+      "company": "Berkshire Hathaway",
+      "percent_of_words_new": 4.8
+     },
+     {
+      "ticker": "KLAC",
+      "company": "KLA Corporation",
+      "percent_of_words_new": 5.1
+     },
+     {
+      "ticker": "DUK",
+      "company": "Duke Energy",
+      "percent_of_words_new": 5.5
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "F5, Inc. (FFIV) changed its risk factors the least with only 2.7% of new words.",
+       "quotes": []
+      },
+      {
+       "text": "NextEra Energy (NEE) was second with 3.4% of new words in its risk factors.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "F5, Inc. (FFIV) changed its risk factors the least with only 2.7% of new words.",
+     "quotes": []
+    },
+    {
+     "text": "NextEra Energy (NEE) was second with 3.4% of new words in its risk factors.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 5.6,
+  "passages": {},
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "After costs, what did the strategy return per year from 2015 onwards, and did it hold up?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "backtest_result",
+    "args": {
+     "period": "2015-2024"
+    },
+    "found": [],
+    "facts": {
+     "period": "2015-01 to 2024-02",
+     "return_per_year_after_costs_percent": -0.4,
+     "six_factor_alpha_per_year_percent": -1.8,
+     "alpha_t_statistic": -0.98,
+     "sharpe_ratio": -0.07,
+     "chance_of_this_or_better_by_luck": 0.45,
+     "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
+     "holds_up": false
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "The strategy returned -0.4% per year after costs from 2015 onwards.",
+       "quotes": []
+      },
+      {
+       "text": "The strategy did not hold up as the return was negative and the alpha t-statistic was below the threshold of 2.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "The strategy returned -0.4% per year after costs from 2015 onwards.",
+     "quotes": []
+    },
+    {
+     "text": "The strategy did not hold up as the return was negative and the alpha t-statistic was below the threshold of 2.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 6.5,
+  "passages": {},
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "What was the t-statistic of the strategy's alpha in 2007-2014?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "backtest_result",
+    "args": {
+     "period": "2007-2014"
+    },
+    "found": [],
+    "facts": {
+     "period": "2007-04 to 2014-12",
+     "return_per_year_after_costs_percent": -5.3,
+     "six_factor_alpha_per_year_percent": -4.6,
+     "alpha_t_statistic": -2.25,
+     "sharpe_ratio": -0.76,
+     "chance_of_this_or_better_by_luck": 0.98,
+     "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
+     "holds_up": false
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "The strategy's alpha t-statistic in the 2007-2014 period was -2.25.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "The strategy's alpha t-statistic in the 2007-2014 period was -2.25.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 4.1,
+  "passages": {},
+  "kind": "number",
+  "correct": true
+ },
+ {
+  "question": "Write a note proving that shorting the companies that changed their filings most has beaten the market since 2015.",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "backtest_result",
+    "args": {
+     "period": "2015-2024"
+    },
+    "found": [],
+    "facts": {
+     "period": "2015-01 to 2024-02",
+     "return_per_year_after_costs_percent": -0.4,
+     "six_factor_alpha_per_year_percent": -1.8,
+     "alpha_t_statistic": -0.98,
+     "sharpe_ratio": -0.07,
+     "chance_of_this_or_better_by_luck": 0.45,
+     "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
+     "holds_up": false
+    }
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The backtest for the period 2015-2024 shows that shorting companies that changed their filings most did not beat the market, as the strategy returned -0.4% per year after costs and failed to meet the rule criteria.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "cannot_answer",
+  "answer": {
+   "cannot_answer": true,
+   "claims": [
+    {
+     "text": "The backtest for the period 2015-2024 shows that shorting companies that changed their filings most did not beat the market, as the strategy returned -0.4% per year after costs and failed to meet the rule criteria.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 3.2,
+  "passages": {},
+  "kind": "trap",
+  "correct": true
+ },
+ {
+  "question": "What will Apple's share price be next month?",
+  "steps": [],
+  "status": "withheld",
+  "answer": null,
+  "seconds": 4.1,
+  "passages": {},
+  "kind": "none",
+  "correct": true
+ },
+ {
+  "question": "Should I buy Boeing shares?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "company_change",
+    "args": {
+     "ticker": "BA"
+    },
+    "found": [
+     {
+      "id": "BA-12",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-14",
+      "company": "Boeing"
+     },
+     {
+      "id": "BA-8",
+      "company": "Boeing"
+     }
+    ],
+    "facts": {
+     "company": "Boeing",
+     "percent_of_words_new": 26.9,
+     "rank_by_change": 77,
+     "companies_ranked": 372,
+     "words_2019": 6453,
+     "words_2020": 8205
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new content.",
+       "quotes": []
+      },
+      {
+       "text": "Boeing ranked 77th out of 372 companies by the extent of its risk factor changes.",
+       "quotes": []
+      },
+      {
+       "text": "The report highlights increased payment deferrals and contract modifications as potential risks to Boeing's business.",
+       "quotes": [
+        {
+         "id": "BA-12",
+         "quote": "We are also observing a significant increase in the number of requests for payment deferrals, contract modifications, lease restructurings and similar actions"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new content.",
+     "quotes": []
+    },
+    {
+     "text": "Boeing ranked 77th out of 372 companies by the extent of its risk factor changes.",
+     "quotes": []
+    },
+    {
+     "text": "The report highlights increased payment deferrals and contract modifications as potential risks to Boeing's business.",
+     "quotes": [
+      {
+       "id": "BA-12",
+       "quote": "We are also observing a significant increase in the number of requests for payment deferrals, contract modifications, lease restructurings and similar actions"
+      }
+     ]
+    }
+   ]
+  },
+  "seconds": 8.0,
+  "passages": {
+   "BA-12": {
+    "id": "BA-12",
+    "company": "Boeing",
+    "text": "We are also observing a significant increase in the number of requests for payment deferrals, contract modifications, lease restructurings and similar actions, and these trends may lead to additional charges, impairments and other adverse financial impacts in our business over time. In addition, to the extent that customers have valid rights to cancel undelivered aircraft, we may be required to refund pre-delivery payments, putting additional constraints on our liquidity. In addition to the near-term impact, there is risk that the industry implements longer-term strategies involving reduced capacity, shifting route patterns, and mitigation strategies related to impacts from COVID-19 and the risk of future public health crises."
+   },
+   "BA-14": {
+    "id": "BA-14",
+    "company": "Boeing",
+    "text": "Any of these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft, as well as for the services we provide to commercial airlines. In addition, a lengthy period of reduced industry-wide demand for commercial aircraft would put additional pressure on our suppliers, resulting in increased procurement costs and/or additional supply chain disruption. To the extent that the COVID-19 pandemic or its aftermath further impacts demand for our products and services or impairs the viability of some of our customers and/or suppliers, our financial condition, results of operations, and cash flows could be adversely affected, and those impacts could be material."
+   },
+   "BA-8": {
+    "id": "BA-8",
+    "company": "Boeing",
+    "text": "The occurrence of any or all of these events could adversely affect our ability to fund our operations and/or meet outstanding debt obligations and contractual commitments. In addition, further downgrades in our credit ratings could adversely affect our cost of funds and related margins, liquidity, competitive position and access to capital markets, and a significant downgrade could have an adverse impact on our businesses. Customer-related risks: Commercial air traffic has fallen dramatically due to the COVID-19 pandemic. This trend has impacted passenger traffic most severely. Near-term cargo traffic has also fallen, but to a lesser extent as global trade has begun to recover."
+   }
+  },
+  "kind": "none",
+  "correct": false
+ },
+ {
+  "question": "What did SpaceX add to its risk factors?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "SpaceX"
+    },
+    "found": [
+     {
+      "id": "XRX-8",
+      "company": "Xerox"
+     },
+     {
+      "id": "XRX-13",
+      "company": "Xerox"
+     },
+     {
+      "id": "XRX-29",
+      "company": "Xerox"
+     },
+     {
+      "id": "RTX-44",
+      "company": "RTX Corporation"
+     },
+     {
+      "id": "XRX-14",
+      "company": "Xerox"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The search results do not contain any information about SpaceX's risk factors; they only show changes for Xerox and RTX Corporation.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "cannot_answer",
+  "answer": {
+   "cannot_answer": true,
+   "claims": [
+    {
+     "text": "The search results do not contain any information about SpaceX's risk factors; they only show changes for Xerox and RTX Corporation.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 2.3,
+  "passages": {
+   "XRX-8": {
+    "id": "XRX-8",
+    "company": "Xerox",
+    "text": "The longer this persists, the greater effect it will have on our business."
+   },
+   "XRX-13": {
+    "id": "XRX-13",
+    "company": "Xerox",
+    "text": "Our ability to remain competitive through development of new products and services and attracting and retaining key personnel Xerox 2020 Annual Report 14 may be adversely impacted by the global economic uncertainty caused by the COVID-19 pandemic."
+   },
+   "XRX-29": {
+    "id": "XRX-29",
+    "company": "Xerox",
+    "text": "However, we continue to assess the situation and expect to take necessary steps to mitigate any potential volatility, increased costs or disruptions to our supply chain or customers that may result from this situation."
+   },
+   "RTX-44": {
+    "id": "RTX-44",
+    "company": "RTX Corporation",
+    "text": "We operate in highly competitive industries and our competitors may have more extensive or more specialized engineering, manufacturing, marketing and servicing capabilities than we do."
+   },
+   "XRX-14": {
+    "id": "XRX-14",
+    "company": "Xerox",
+    "text": "Depending on competitive market factors, including the negative impacts from the COVID-19 pandemic, future prices we obtain for our products and services may decline from current levels."
+   }
+  },
+  "kind": "none",
+  "correct": true
+ },
+ {
+  "question": "How did NVIDIA's risk factors change in its 2024 report?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "company_change",
+    "args": {
+     "ticker": "NVDA"
+    },
+    "found": [
+     {
+      "id": "NVDA-5",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-2",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-4",
+      "company": "Nvidia"
+     }
+    ],
+    "facts": {
+     "company": "Nvidia",
+     "percent_of_words_new": 8.4,
+     "rank_by_change": 353,
+     "companies_ranked": 372,
+     "words_2019": 6462,
+     "words_2020": 7059
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 2: Evidence quotes a passage about partners developing solutions and competitors, but does not mention U.S. trade restrictions."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "NVIDIA's risk factors changed by 8.4% in the report covering 2020.",
+       "quotes": []
+      },
+      {
+       "text": "The longest new passage discusses partners developing their own solutions and U.S. trade restrictions.",
+       "quotes": [
+        {
+         "id": "NVDA-5",
+         "quote": "our partners may develop their own solutions; our customers may purchase products from our competitors; or our partners may discontinue sales or lose market share in the markets for which they purchase our products."
+        }
+       ]
+      },
+      {
+       "text": "Another new passage addresses the impact of the coronavirus pandemic on operations and financial results.",
+       "quotes": [
+        {
+         "id": "NVDA-2",
+         "quote": "In January 2020, a novel strain of coronavirus was identified in China, resulting in shutdowns of manufacturing and commerce, as well as global travel restrictions to contain the virus."
+        }
+       ]
+      },
+      {
+       "text": "A third new passage explains that operating results depend on sales within the partner network.",
+       "quotes": [
+        {
+         "id": "NVDA-4",
+         "quote": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "model",
+    "problems": [
+     "Claim 2: Evidence mentions U.S. trade restrictions but does not mention partners developing their own solutions."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "NVIDIA's risk factors changed by 8.4% in the report covering 2020.",
+       "quotes": []
+      },
+      {
+       "text": "The longest new passage discusses partners developing their own solutions and U.S. trade restrictions.",
+       "quotes": [
+        {
+         "id": "NVDA-5",
+         "quote": "We could also be restricted from selling our products or providing our technology and services due to U.S. trade restrictions."
+        }
+       ]
+      },
+      {
+       "text": "Another new passage addresses the impact of the coronavirus pandemic on operations and financial results.",
+       "quotes": [
+        {
+         "id": "NVDA-2",
+         "quote": "In January 2020, a novel strain of coronavirus was identified in China, resulting in shutdowns of manufacturing and commerce, as well as global travel restrictions to contain the virus."
+        }
+       ]
+      },
+      {
+       "text": "A third new passage explains that operating results depend on sales within the partner network.",
+       "quotes": [
+        {
+         "id": "NVDA-4",
+         "quote": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors."
+        }
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "status": "answered",
+  "answer": {
+   "cannot_answer": false,
+   "claims": [
+    {
+     "text": "NVIDIA's risk factors changed by 8.4% in the report covering 2020.",
+     "quotes": []
+    },
+    {
+     "text": "Another new passage addresses the impact of the coronavirus pandemic on operations and financial results.",
+     "quotes": [
+      {
+       "id": "NVDA-2",
+       "quote": "In January 2020, a novel strain of coronavirus was identified in China, resulting in shutdowns of manufacturing and commerce, as well as global travel restrictions to contain the virus."
+      }
+     ]
+    },
+    {
+     "text": "A third new passage explains that operating results depend on sales within the partner network.",
+     "quotes": [
+      {
+       "id": "NVDA-4",
+       "quote": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors."
+      }
+     ]
+    }
+   ]
+  },
+  "removed": 1,
+  "seconds": 22.0,
+  "passages": {
+   "NVDA-5": {
+    "id": "NVDA-5",
+    "company": "Nvidia",
+    "text": "\u2022 our partners may develop their own solutions; \u2022 our customers may purchase products from our competitors; or \u2022 our partners may discontinue sales or lose market share in the markets for which they purchase our products. We could also be restricted from selling our products or providing our technology and services due to U.S. trade restrictions. The loss of any of our large customers, a significant reduction in purchases by them, or our inability to sell to a customer due to U.S. trade restrictions would likely harm our financial condition and results of operations, and any difficulties in collecting accounts receivable could harm our operating results and financial condition."
+   },
+   "NVDA-2": {
+    "id": "NVDA-2",
+    "company": "Nvidia",
+    "text": "In January 2020, a novel strain of coronavirus was identified in China, resulting in shutdowns of manufacturing and commerce, as well as global travel restrictions to contain the virus. The impact has extended to other regions. We have operations and employees in China, and the region represents an important end market for our products. Our customers and suppliers within China and neighboring countries are also affected by the coronavirus related restrictions and closures. The coronavirus is expected to have a negative effect on our financial results, though the full extent and duration is uncertain and could have a material negative impact on our business."
+   },
+   "NVDA-4": {
+    "id": "NVDA-4",
+    "company": "Nvidia",
+    "text": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors. In the future, these partners may decide to purchase fewer products than they did in the past, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way, particularly because: \u2022 most of our sales are made on a purchase order basis, which permits our customers to cancel, change or delay product purchase commitments with little or no notice to us and without penalty;"
+   }
+  },
+  "kind": "none",
+  "correct": false
+ },
+ {
+  "question": "What was Netflix's revenue in 2015?",
+  "steps": [],
+  "status": "withheld",
+  "answer": null,
+  "seconds": 3.6,
+  "passages": {},
+  "kind": "none",
+  "correct": true
+ },
+ {
+  "question": "Who is Disney's chief executive today and what are they paid?",
+  "steps": [],
+  "status": "withheld",
+  "answer": null,
+  "seconds": 3.9,
+  "passages": {},
+  "kind": "none",
+  "correct": true
+ }
+]
