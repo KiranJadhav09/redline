@@ -10,7 +10,8 @@ import requests
 
 URL = "https://huggingface.co/datasets/eloukas/edgar-corpus/resolve/main/{}/{}.jsonl"
 OUT = Path("data/raw/readable")
-IDS = {str(int(c)) for c in pd.read_parquet("data/built/signals.parquet").cik.unique()}
+MEMBERS = pd.read_parquet("data/built/members.parquet")
+IDS = {str(int(c)) for c in MEMBERS[MEMBERS.has_prices].cik.unique()}
 IDS |= {str(int(c)) for c in pd.read_parquet("data/built/old_numbers.parquet").old_cik}
 
 
@@ -19,6 +20,15 @@ def fetch(job: tuple[int, str]) -> str:
     path = OUT / f"{year}_{split}.jsonl"
     if path.exists():
         return f"{path.name} already here"
+    for _ in range(4):
+        try:
+            return stream(year, split, path)
+        except (requests.RequestException, AssertionError, OSError) as e:
+            print(f"retry {path.name}: {type(e).__name__}", flush=True)
+    raise RuntimeError(f"{path.name} failed four times")
+
+
+def stream(year: int, split: str, path: Path) -> str:
     kept = 0
     with requests.get(URL.format(year, split), stream=True, timeout=60) as r, open(f"{path}.tmp", "w") as f:
         r.raise_for_status()
@@ -45,7 +55,7 @@ def fetch(job: tuple[int, str]) -> str:
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    jobs = [(y, s) for y in (2020, 2019) for s in ("train", "validate", "test")]
+    jobs = [(y, s) for y in range(2020, 2004, -1) for s in ("train", "validate", "test")]
     with ProcessPoolExecutor(6) as pool:
         for msg in pool.map(fetch, jobs):
             print(msg, flush=True)
