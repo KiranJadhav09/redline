@@ -1,4 +1,4 @@
-.PHONY: check data universe history backtest rag evals export web preview deploy
+.PHONY: check check-analyst evals-live data universe history backtest rag evals export web preview deploy
 data: ## Download all source data (about 30 GB passes through, 6 GB is kept)
 	scripts/fetch_reference.sh
 	scripts/fetch_filings.sh
@@ -22,6 +22,10 @@ export: ## Write the website's data files
 	uv run python -m fde_filing_redline.workbench
 check: ## Compare the workbench's browser engine with the Python backtest
 	node --no-warnings web/scripts/check_engine.mts
+check-analyst: ## Test the built live analyst against a stand-in model (costs nothing)
+	node --no-warnings web/scripts/check_analyst.mts
+evals-live: ## Score the live analyst; needs "make preview" running with a key. Costs money
+	uv run python -m fde_filing_redline.evals live
 web: ## Build the website
 	cd web && npm install && npm run build
 preview: ## Open the built website at http://localhost:8160

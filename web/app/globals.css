@@ -210,3 +210,18 @@ footer p + p { margin-top: 0.8rem; }
   .log table { min-width: 36rem; }
   .log th:first-child { width: 13.5rem; }
 }
+
+/* Live questions */
+.live .run { margin-top: 2rem; }
+.live .fail { margin-top: 1.5rem; }
+.live .answer { margin-top: 0.5rem; }
+.recorded { margin-top: 4.5rem; }
+.recorded + .agent, .live + .agent { margin-top: 1.75rem; }
+.answer h4 { font-size: 1rem; font-weight: 600; }
+.answer ul { list-style: disc; margin: 0.6rem 0 0 1.2rem; }
+.save { margin-top: 1.4rem; padding: 0.85rem 1.5rem; }
+.chips button:disabled { opacity: 0.55; cursor: default; }
+.steps .now::before { animation: breathe 1.4s ease-in-out infinite; }
+.steps li:last-child.now::after { display: none; }
+@keyframes breathe { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .steps .now::before { animation: none; } }

@@ -16,7 +16,8 @@ An AI research desk that finds what companies changed in their yearly risk repor
 | `agents.py` | A local language model that plans, uses four tools, and must quote | Questions with known answers: `results/agents.json` |
 | The checker in `agents.py` | Code checks every quote and number, then a second model pass looks for overreach | Good answers damaged on purpose: `results/checker.json` |
 | Workbench: `workbench.py`, `web/lib/engine.ts` | Visitors test their own ideas in the browser, on 2007 to 2014, with 2015 to 2022 kept aside | `make check`: monthly returns, alpha, factor exposures and word lookups match Python |
-| `web/` | Static site. Search runs in the visitor's browser | Built, then tried at desktop and phone sizes |
+| Live analyst: `web/server/` | The same agent on Claude, for visitors' own questions and research notes. Off until a key is set | `make check-analyst`: 26 checks against a stand-in model. Not yet scored with Claude |
+| `web/` | Static pages. Search runs in the visitor's browser | Built, then tried at desktop and phone sizes |
 
 ## Run it
 
@@ -25,10 +26,28 @@ make setup      # Python packages
 make preview    # open the built site at http://localhost:8160
 make test
 make check      # browser engine against the Python backtest
+make check-analyst  # live analyst against a stand-in model; costs nothing
 make deploy     # build and put it on Vercel; asks you to sign in if needed
 ```
 
 Rebuild from nothing with `make data universe history backtest rag evals export web`. About 30 GB passes through and 6 GB is kept. `evals` needs [Ollama](https://ollama.com) running with `qwen3.5:9b`.
+
+## Switch on the live analyst
+
+It costs money for every question, so it stays off, and hidden, until a key exists.
+
+1. In the [Claude Console](https://platform.claude.com), create a workspace for this site only. Set its monthly spend limit, then create an API key in it.
+2. In the Vercel project's settings, under Environment Variables, add `ANTHROPIC_API_KEY` for Production only and mark it sensitive.
+3. Run `make deploy`. Vercel gives a new key only to new deployments.
+
+| Setting (optional) | Default | Meaning |
+|---|---|---|
+| `ANALYST_DAILY_USD` | 2 | Most to spend in a day, in dollars. 0 switches it off |
+| `ANALYST_RUNS_PER_VISITOR` | 5 | Questions one visitor may ask in a day |
+
+A short answer stops making model calls after $0.25, and a note after $0.60, so a run can go over by its last call. To score it on the 22 known questions, run `make preview` with a key and both settings raised, then `make evals-live`. That could cost up to about $8.
+
+Claude Opus 5.6 requires Anthropic to keep requests for 30 days, and the page tells visitors their question goes to Claude. The site itself stores no questions. It keeps a one-way code of each visitor's address for a day, to count questions.
 
 ## Read this before trusting it
 
@@ -37,7 +56,8 @@ Rebuild from nothing with `make data universe history backtest rag evals export 
 - **Small effects could hide.** The test would reliably notice an alpha of about 4.5% a year. The paper reported far more, for a wider set of companies and with quarterly reports.
 - **"2020 report" means the report whose year ends in 2020.** For a few companies, such as NVIDIA, that is January 2020.
 - **The search questions were written by the same model family that reads the filings**, in reworded language, which favours search by meaning.
-- **The agents' runs on the site are recordings.** The model is not hosted.
+- **The agents' runs on the site are recordings** of a small local model. The live analyst uses a different model, Claude Opus 5.6, and its answers have not been scored.
+- **The live analyst's daily budget is a brake, not a guarantee.** Counts sit in a shared cache that can lose entries. The spend limit on the key's workspace is the real ceiling.
 - **The workbench uses other prices.** Its returns reach every visitor, so they come from an openly licensed dataset and are rounded to 0.1%. Its figure for the published idea after 2014 is -0.1% a year, against -0.3% in the main backtest.
 - **The workbench can be misused.** It raises the bar with each idea tried, but anyone can clear the list and start again.
 - **Weak spots in the checker.** The model reviewer misses some claims whose meaning was reversed (it stopped 7 of 9). The number check only asks whether a number came from some tool, not whether it is the right one, and it ignores minus signs. It missed 1 altered number in 14. Altered quotes and wrong sources were all caught.

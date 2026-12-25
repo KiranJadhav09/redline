@@ -1,6 +1,7 @@
 import { Agent } from "@/components/Agent";
 import { Growth, Luck } from "@/components/Charts";
 import { Company } from "@/components/Company";
+import { Live } from "@/components/Live";
 import { Redline } from "@/components/Redline";
 import { Search } from "@/components/Search";
 import { month, num, pct, signed, site } from "@/lib/site";
@@ -88,6 +89,7 @@ export default function Page() {
             A language model plans the work and picks its tools. Then code checks every quote, word for word, and every number, and a
             second pass looks for claims that go too far. What fails is sent back or removed.
           </p>
+          <Live />
           <Agent runs={picks} />
         </section>
 
@@ -253,8 +255,9 @@ export default function Page() {
               <b>It covers large US companies and yearly reports.</b> The paper also used smaller companies and quarterly reports.
             </li>
             <li>
-              <b>The analyst runs are recordings.</b> The search is live. The questions and grading rules were written by the same system that
-              built the site, not by an outside reviewer.
+              <b>The analyst&rsquo;s score comes from its recorded runs.</b> A small model answered those questions on one computer. Live questions,
+              when they are switched on, go to a different model that has not been scored. The questions and grading rules were written by
+              the same system that built the site, not by an outside reviewer.
             </li>
           </ul>
         </section>

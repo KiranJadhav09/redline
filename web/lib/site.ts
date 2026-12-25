@@ -12,7 +12,7 @@ export type Step =
   | { type: "check"; by: "code" | "model"; problems: string[]; draft: { cannot_answer?: boolean; claims: Claim[] } };
 export type Run = {
   question: string; kind: string; status: "answered" | "cannot_answer" | "withheld"; correct: boolean; seconds: number;
-  removed?: number; steps: Step[]; answer: { claims: Claim[] } | null; passages: Record<string, string>;
+  removed?: number; steps: Step[]; answer: { title?: string; claims: Claim[]; to_check?: string[] } | null; passages: Record<string, string>;
 };
 type Score = { recall_at_5: number; recall_at_5_95: number[]; recall_at_1: number; mrr_at_10: number };
 export type Site = {

@@ -1,12 +1,14 @@
-"""Score the search, the agents and the checker. Usage: python -m fde_filing_redline.evals [rag|agents|checker]"""
+"""Score the search, the agents and the checker. Usage: python -m fde_filing_redline.evals [rag|agents|checker|live]"""
 
 import json
 import random
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import numpy as np
+import requests
 
 from fde_filing_redline import agents
 from fde_filing_redline.agents import Desk, chat, check, flat, numbers, review
@@ -154,18 +156,47 @@ def run_agents() -> None:
         runs.append(r)
         print(q["kind"], "OK " if r["correct"] else "BAD", r["status"], r["seconds"], q["q"][:80], flush=True)
         (RES / "agent_runs.json").write_text(json.dumps(runs, indent=1))
+    summary = summarise(runs, agents.MODEL)
+    print(summary)
+    (RES / "agents.json").write_text(json.dumps(summary, indent=1))
+
+
+def summarise(runs: list[dict], model: str) -> dict:
     by = {k: [r["correct"] for r in runs if r["kind"] == k] for k in ("text", "number", "trap", "none")}
-    summary = {
+    return {
         "questions": len(runs),
         "correct": sum(r["correct"] for r in runs),
         "by_kind": {k: [sum(v), len(v)] for k, v in by.items()},
         "withheld": sum(r["status"] == "withheld" for r in runs),
         "sent_back": sum(sum(bool(s.get("problems")) for s in r["steps"]) > 0 for r in runs),
         "median_seconds": float(np.median([r["seconds"] for r in runs])),
-        "model": agents.MODEL,
+        "model": model,
     }
+
+
+def live() -> None:
+    """Put the same questions to the live analyst served by `make preview`. This spends money on the key it runs with."""
+    site = "http://localhost:8160"
+
+    def ask(item: tuple[int, dict]) -> dict:
+        n, q = item
+        # Each question counts as its own visitor, which only the local server allows
+        head = {"origin": site, "x-real-ip": f"10.1.0.{n}"}
+        r = requests.post(f"{site}/api/ask", json={"question": q["q"]}, headers=head, timeout=300)
+        end = json.loads(r.text.strip().splitlines()[-1])
+        if "run" not in end:
+            raise SystemExit(f"Stopped at question {n + 1}: {end.get('why')}")
+        run = end["run"] | {"kind": q["kind"], "dollars": end["dollars"]}
+        run["correct"] = grade(q, run)
+        print(q["kind"], "OK " if run["correct"] else "BAD", run["status"], q["q"][:80], flush=True)
+        return run
+
+    with ThreadPoolExecutor(3) as pool:
+        runs = list(pool.map(ask, enumerate(questions(Desk(load_index())))))
+    summary = summarise(runs, "live") | {"dollars": round(sum(r["dollars"] for r in runs), 2)}
     print(summary)
-    (RES / "agents.json").write_text(json.dumps(summary, indent=1))
+    (RES / "live_runs.json").write_text(json.dumps(runs, indent=1))
+    (RES / "live.json").write_text(json.dumps(summary, indent=1))
 
 
 OPPOSITE = [
@@ -234,4 +265,4 @@ def checker() -> None:
 
 
 if __name__ == "__main__":
-    {"rag": rag, "agents": run_agents, "checker": checker}[sys.argv[1]]()
+    {"rag": rag, "agents": run_agents, "checker": checker, "live": live}[sys.argv[1]]()
