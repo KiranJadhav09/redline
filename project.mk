@@ -1,4 +1,4 @@
-.PHONY: data universe history backtest rag evals export web preview deploy
+.PHONY: check data universe history backtest rag evals export web preview deploy
 data: ## Download all source data (about 30 GB passes through, 6 GB is kept)
 	scripts/fetch_reference.sh
 	scripts/fetch_filings.sh
@@ -19,6 +19,9 @@ evals: ## Score search, agents and checker (needs Ollama running)
 	uv run python -m fde_filing_redline.evals checker
 export: ## Write the website's data files
 	uv run python -m fde_filing_redline.export
+	uv run python -m fde_filing_redline.workbench
+check: ## Compare the workbench's browser engine with the Python backtest
+	node --no-warnings web/scripts/check_engine.mts
 web: ## Build the website
 	cd web && npm install && npm run build
 preview: ## Open the built website at http://localhost:8160

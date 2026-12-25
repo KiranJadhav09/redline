@@ -45,7 +45,7 @@ export default function Page() {
           <a href="#read">Read</a>
           <a href="#ask">Ask</a>
           <a href="#result">Result</a>
-          <a href="#method">Method</a>
+          <a href="workbench/">Workbench</a>
         </nav>
       </header>
       <main id="main">
@@ -168,6 +168,17 @@ export default function Page() {
               </table>
             </div>
           </div>
+        </section>
+
+        <section id="try">
+          <h2>Now test your own idea.</h2>
+          <p className="lead">
+            Do companies that start warning about cyber attacks do worse? The workbench tests ideas like that on fifteen years of
+            reports, in a second or so, and tells you when a result is probably luck.
+          </p>
+          <a className="solid go" href="workbench/">
+            Open the workbench
+          </a>
         </section>
 
         <section id="method">

@@ -157,3 +157,56 @@ footer p + p { margin-top: 0.8rem; }
   .animate ins, .animate del { animation: none; }
 }
 .fail { margin-top: 1.4rem; font-weight: 600; }
+
+.go { display: inline-block; padding: 0.95rem 1.7rem; margin-top: 2rem; text-decoration: none; }
+.bench-head { margin-top: clamp(3rem, 7vw, 5.5rem); }
+.bench-head h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); }
+.bench { margin-top: 3.5rem; }
+.bench .chips { align-items: center; }
+.idea { background: var(--wash); border-radius: 1.25rem; padding: clamp(1.4rem, 4vw, 2.5rem); margin-top: 1.4rem; display: grid; gap: 1.8rem; }
+.idea fieldset { border: 0; min-width: 0; }
+.idea legend, .idea .label { display: block; font-weight: 600; margin-bottom: 0.6rem; padding: 0; }
+.idea input[type="text"] { width: 100%; padding: 0.8rem 1rem; border: 1px solid var(--line); border-radius: 0.7rem; background: var(--paper); }
+.idea .quiet { margin-top: 0.5rem; }
+.choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.choices label { background: var(--paper); border: 1px solid var(--line); border-radius: 0.7rem; padding: 0.6rem 1rem; cursor: pointer; }
+.choices .on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); font-weight: 600; }
+.choices label:focus-within { outline: 2px solid var(--ink); outline-offset: 2px; }
+.fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.idea .solid { justify-self: start; padding: 0.95rem 1.7rem; }
+.solid:disabled { opacity: 0.55; cursor: default; }
+.found { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; }
+.found .none { color: var(--red); }
+#outcome { scroll-margin-top: 3rem; margin-top: 4.5rem; }
+#outcome:focus { outline: none; }
+#outcome h2 { font-size: clamp(3.4rem, 11vw, 8rem); letter-spacing: -0.05em; }
+#outcome .lead { max-width: 46rem; }
+.confirm { margin-top: 4rem; border-top: 1px solid #2c3038; padding-top: 2.2rem; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.confirm p { max-width: 38rem; }
+.light { background: #fff; color: var(--ink); border: 0; border-radius: 1rem; padding: 0.95rem 1.7rem; font-weight: 600; }
+.light:hover { background: #dfe2e7; }
+.tools { display: flex; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin-top: 2.5rem; }
+.tools .link { margin: 0; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 clamp(2rem, 5vw, 4rem); }
+.pair table { min-width: 0; }
+.pair .scroll { min-width: 0; }
+.log table { min-width: 44rem; }
+.log th, .log td { border-color: var(--line); }
+.log thead th { color: var(--mid); }
+.log th:first-child { max-width: 24rem; }
+@media (max-width: 800px) {
+  .fields, .pair { grid-template-columns: minmax(0, 1fr); }
+  .pair .scroll { margin-top: 3rem; }
+}
+.bench-head { max-width: none; padding-inline: 0; }
+.bench-head > *:not(.bench), .bench > *:not(.dark) { max-width: 65.5rem; margin-inline: auto; width: calc(100% - 2.5rem); }
+.bench-head > .lead { padding-right: max(0px, calc(100% - 40rem)); }
+.log { margin-top: var(--gap); scroll-margin-top: 5rem; }
+.log .scroll { margin-top: 2.5rem; }
+.log .link { text-align: left; font-weight: 500; margin: 0; padding: 0; }
+.log > .link { margin-top: 1.6rem; }
+.idea .link { justify-self: start; margin: -0.8rem 0 -0.6rem; }
+@media (max-width: 800px) {
+  .log table { min-width: 36rem; }
+  .log th:first-child { width: 13.5rem; }
+}

@@ -9,14 +9,14 @@ const R = 12;
 const T = 14;
 const BASE = H - 28;
 
-export function Growth({ curve, split }: { curve: { month: string; value: number }[]; split: string }) {
+export function Growth({ curve, split }: { curve: { month: string; value: number }[]; split?: string }) {
   const [at, setAt] = useState<number | null>(null);
   const values = curve.map((c) => c.value);
   const lo = Math.floor(Math.min(...values, 1) * 10) / 10;
   const hi = Math.ceil(Math.max(...values, 1) * 10) / 10;
   const x = (i: number) => L + ((W - L - R) * i) / (curve.length - 1);
   const y = (v: number) => BASE - ((BASE - T) * (v - lo)) / (hi - lo);
-  const cut = curve.findIndex((c) => c.month >= split);
+  const cut = split ? curve.findIndex((c) => c.month >= split) : -1;
   const ticks = [lo, 1, hi].filter((v, i, a) => a.indexOf(v) === i);
   const move = (e: PointerEvent<SVGSVGElement>) => {
     const b = e.currentTarget.getBoundingClientRect();
@@ -41,10 +41,14 @@ export function Growth({ curve, split }: { curve: { month: string; value: number
             </text>
           </g>
         ))}
-        <line x1={x(cut)} x2={x(cut)} y1={T} y2={BASE} className="axis" strokeDasharray="2 4" />
-        <text x={x(cut) + 8} y={T + 10}>
-          After the paper&rsquo;s data
-        </text>
+        {cut > 0 && (
+          <>
+            <line x1={x(cut)} x2={x(cut)} y1={T} y2={BASE} className="axis" strokeDasharray="2 4" />
+            <text x={x(cut) + 8} y={T + 10}>
+              After the paper&rsquo;s data
+            </text>
+          </>
+        )}
         <path d={curve.map((c, i) => `${i ? "L" : "M"}${x(i).toFixed(1)} ${y(c.value).toFixed(1)}`).join("")} className="line" />
         <circle cx={x(shown)} cy={y(curve[shown].value)} r="4.5" className="dot" />
         <text x={L} y={H - 6}>
@@ -58,13 +62,15 @@ export function Growth({ curve, split }: { curve: { month: string; value: number
   );
 }
 
-export function Luck({ era }: { era: Era }) {
+export function Luck({ era }: { era: Pick<Era, "histogram" | "actual_gross"> }) {
   const [at, setAt] = useState<number | null>(null);
   const bins = era.histogram;
   const lo = Math.min(bins[0].from, era.actual_gross) - 0.005;
   const hi = Math.max(bins[bins.length - 1].to, era.actual_gross) + 0.005;
   const top = Math.max(...bins.map((b) => b.n));
   const x = (v: number) => L + ((W - L - R) * (v - lo)) / (hi - lo);
+  const step = [0.01, 0.02, 0.05, 0.1, 0.2, 0.5].find((v) => (hi - lo) / v <= 6) ?? 1;
+  const marks = Array.from({ length: 13 }, (_, i) => (i - 6) * step);
   const right = x(era.actual_gross) > W * 0.6;
   return (
     <figure>
@@ -89,7 +95,7 @@ export function Luck({ era }: { era: Era }) {
         <text x={x(era.actual_gross) + (right ? -8 : 8)} y={T + 10} textAnchor={right ? "end" : "start"} className="strong">
           The real filings: {pct(era.actual_gross)}
         </text>
-        {[-0.04, -0.02, 0, 0.02, 0.04].filter((v) => v > lo && v < hi).map((v) => (
+        {marks.filter((v) => v > lo + step / 4 && v < hi - step / 4).map((v) => (
           <text key={v} x={x(v)} y={H - 6} textAnchor="middle">
             {pct(v, 0)}
           </text>

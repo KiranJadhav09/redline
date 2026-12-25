@@ -15,6 +15,7 @@ An AI research desk that finds what companies changed in their yearly risk repor
 | `rag.py` | Search over 14,890 changed passages by words, by meaning, or both | 100 questions: meaning found the right passage in the top five 82% of the time, words 57%, both 76%. Meaning is used |
 | `agents.py` | A local language model that plans, uses four tools, and must quote | Questions with known answers: `results/agents.json` |
 | The checker in `agents.py` | Code checks every quote and number, then a second model pass looks for overreach | Good answers damaged on purpose: `results/checker.json` |
+| Workbench: `workbench.py`, `web/lib/engine.ts` | Visitors test their own ideas in the browser, on 2007 to 2014, with 2015 to 2022 kept aside | `make check`: monthly returns, alpha, factor exposures and word lookups match Python |
 | `web/` | Static site. Search runs in the visitor's browser | Built, then tried at desktop and phone sizes |
 
 ## Run it
@@ -23,6 +24,7 @@ An AI research desk that finds what companies changed in their yearly risk repor
 make setup      # Python packages
 make preview    # open the built site at http://localhost:8160
 make test
+make check      # browser engine against the Python backtest
 make deploy     # build and put it on Vercel; asks you to sign in if needed
 ```
 
@@ -36,6 +38,8 @@ Rebuild from nothing with `make data universe history backtest rag evals export 
 - **"2020 report" means the report whose year ends in 2020.** For a few companies, such as NVIDIA, that is January 2020.
 - **The search questions were written by the same model family that reads the filings**, in reworded language, which favours search by meaning.
 - **The agents' runs on the site are recordings.** The model is not hosted.
+- **The workbench uses other prices.** Its returns reach every visitor, so they come from an openly licensed dataset and are rounded to 0.1%. Its figure for the published idea after 2014 is -0.1% a year, against -0.3% in the main backtest.
+- **The workbench can be misused.** It raises the bar with each idea tried, but anyone can clear the list and start again.
 - **Weak spots in the checker.** The model reviewer misses some claims whose meaning was reversed (it stopped 7 of 9). The number check only asks whether a number came from some tool, not whether it is the right one, and it ignores minus signs. It missed 1 altered number in 14. Altered quotes and wrong sources were all caught.
 - **Known agent failures.** Asked about NVIDIA's 2024 report, it answered with 2020 data. Asked whether to buy Boeing, it gave facts without declining.
 
@@ -43,6 +47,6 @@ Rebuild from nothing with `make data universe history backtest rag evals export 
 `docs/research_plan.md` (rules, changes and outcome).
 
 ## Data
-[EDGAR-CORPUS](https://huggingface.co/datasets/eloukas/edgar-corpus) (Apache 2.0), [10-X](https://huggingface.co/datasets/theaayushbajaj/10-X-raw-v1) (Apache 2.0), SEC submissions API, [S&P 500 history](https://github.com/fja05680/sp500) (MIT), Kenneth French data library, and Yahoo Finance prices for private calculation only. Raw prices are not published.
+[EDGAR-CORPUS](https://huggingface.co/datasets/eloukas/edgar-corpus) (Apache 2.0), [10-X](https://huggingface.co/datasets/theaayushbajaj/10-X-raw-v1) (Apache 2.0), SEC submissions API, [S&P 500 history](https://github.com/fja05680/sp500) (MIT), Kenneth French data library, [FINSABER-data](https://huggingface.co/datasets/waylonli/FINSABER-data) prices (labelled Apache 2.0) for the workbench, and Yahoo Finance prices for private calculation only. Raw prices are not published.
 
 Research demonstration, not investment advice.
