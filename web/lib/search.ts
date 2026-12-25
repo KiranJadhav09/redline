@@ -68,8 +68,8 @@ export function loadMeaning(): Promise<void> {
     ]);
     env.allowRemoteModels = false;
     env.allowLocalModels = true;
-    // Relative to the page, so the site also works when it is hosted under a folder
-    env.localModelPath = new URL("models/", document.baseURI).href;
+    // A path, not a full address: the library skips the tokenizer for addresses. Relative, so the site also works when it is hosted under a folder
+    env.localModelPath = new URL("models/", document.baseURI).pathname;
     if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = new URL("ort/", document.baseURI).href;
     const pipe = await pipeline("feature-extraction", "minilm", { dtype: "q8", device: "wasm" });
     vectors = new Int8Array(buf);

@@ -53,3 +53,6 @@ The idea **holds up** only if, after 2014, the primary signal's return after cos
 **4. After the first result, before the second: the filing text is replaced.** A check of the text, not of the returns, showed that the long-history dataset often holds the wrong part of the report. Its section length was within 10% of a second source for both years in only 34% of 314 companies. There the two sources agree on the redline share (rank correlation 0.93). Elsewhere they do not (0.28). A test on that text mostly measures extraction errors.
 
 The test is run again with EDGAR-CORPUS text and exact filing dates from the SEC. The signal, portfolio, costs, tests and decision rule stay the same. This text ends with reports covering 2020, so the deciding period ends about February 2022. The second run decides the answer. The first run stays in `results/first_run/` and on the website. No third version will be run.
+
+## Outcome
+**The idea does not hold up.** Second run, January 2015 to February 2022 (86 months): -0.3% a year after costs, six-factor alpha t = -1.16, permutation p = 0.45. The first run also said no. All figures are in `results/backtest.json` and `results/first_run/`.

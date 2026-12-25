@@ -62,6 +62,7 @@ export function Agent({ runs }: { runs: Run[] }) {
               ))}
             </div>
           ))}
+          {!r.correct && <p className="fail">We count this run as a failure. The analyst should have said that its data cannot answer the question.</p>}
           <p className="quiet">
             Recorded run, {Math.round(r.seconds)} seconds.
             {r.removed ? ` ${r.removed} unsupported ${r.removed === 1 ? "claim was" : "claims were"} removed.` : ""}

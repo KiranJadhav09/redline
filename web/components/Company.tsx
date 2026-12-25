@@ -5,6 +5,7 @@ import { Redline } from "./Redline";
 
 type Firm = { words: number[]; removed: number; passages: { id: string; kind: string; text: string; before: string }[] };
 const SHOW = 6;
+const PACKS = 12;
 
 export function Company({ firms, start }: { firms: Site["firms"]; start: string }) {
   const [t, setT] = useState(start);
@@ -14,14 +15,14 @@ export function Company({ firms, start }: { firms: Site["firms"]; start: string 
 
   useEffect(() => {
     let live = true;
-    fetch(`d/firm/${t}.json`)
+    fetch(`d/firm/${(f.rank - 1) % PACKS}.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
-      .then((data) => live && setGot({ t, data }))
+      .then((pack) => live && setGot({ t, data: pack[t] }))
       .catch(() => live && setGot({ t, error: true }));
     return () => {
       live = false;
     };
-  }, [t]);
+  }, [t, f.rank]);
 
   const d = got.t === t ? got.data : undefined;
   const byName = [...firms].sort((a, b) => a.name.localeCompare(b.name));

@@ -41,7 +41,7 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "Live Nation noted a potential decrease in artists' willingness to tour due to varying restrictions.",
+       "text": "Live Nation stated in its 2020 report that there was a potential for decreased willingness of artists to tour due to varying restrictions.",
        "quotes": [
         {
          "id": "LYV-8",
@@ -58,7 +58,7 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "Live Nation noted a potential decrease in artists' willingness to tour due to varying restrictions.",
+     "text": "Live Nation stated in its 2020 report that there was a potential for decreased willingness of artists to tour due to varying restrictions.",
      "quotes": [
       {
        "id": "LYV-8",
@@ -68,7 +68,7 @@
     }
    ]
   },
-  "seconds": 6.4,
+  "seconds": 9.8,
   "passages": {
    "LYV-27": {
     "id": "LYV-27",
@@ -204,7 +204,7 @@
     }
    ]
   },
-  "seconds": 14.3,
+  "seconds": 13.6,
   "passages": {
    "AAPL-0": {
     "id": "AAPL-0",
@@ -379,7 +379,7 @@
     }
    ]
   },
-  "seconds": 22.5,
+  "seconds": 21.5,
   "passages": {
    "NFLX-4": {
     "id": "NFLX-4",
@@ -448,13 +448,13 @@
     "type": "check",
     "by": "model",
     "problems": [
-     "Claim 1: Evidence states airlines implemented reductions; it does not state Boeing claimed these actions caused negative impacts to customers' revenue and earnings."
+     "Claim 1: Evidence states airlines implemented reductions; it does not state Boeing noted these actions caused negative impacts to customers' revenue and earnings."
     ],
     "draft": {
      "cannot_answer": false,
      "claims": [
       {
-       "text": "Boeing stated that airlines have significantly reduced capacity and implemented staffing reductions, causing negative impacts to customers' revenue and earnings.",
+       "text": "Boeing noted that airlines have significantly reduced capacity and implemented staffing reductions, causing negative impacts to customers' revenue and earnings.",
        "quotes": [
         {
          "id": "BA-9",
@@ -463,7 +463,7 @@
        ]
       },
       {
-       "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+       "text": "Boeing stated that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
        "quotes": [
         {
          "id": "BA-14",
@@ -491,16 +491,16 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "Boeing stated that airlines have significantly reduced capacity and may implement further reductions in the near future.",
+       "text": "Boeing stated that most airlines have significantly reduced their capacity and are implementing staffing reductions.",
        "quotes": [
         {
          "id": "BA-9",
-         "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future."
+         "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future. Many airlines are also implementing significant reductions in staffing."
         }
        ]
       },
       {
-       "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+       "text": "Boeing noted that these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft.",
        "quotes": [
         {
          "id": "BA-14",
@@ -526,16 +526,16 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "Boeing stated that airlines have significantly reduced capacity and may implement further reductions in the near future.",
+     "text": "Boeing stated that most airlines have significantly reduced their capacity and are implementing staffing reductions.",
      "quotes": [
       {
        "id": "BA-9",
-       "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future."
+       "quote": "Most airlines have significantly reduced their capacity, and many could implement further reductions in the near future. Many airlines are also implementing significant reductions in staffing."
       }
      ]
     },
     {
-     "text": "Boeing noted that these factors would impact demand for both single-aisle and wide-body commercial aircraft.",
+     "text": "Boeing noted that these factors would have a significant impact on the demand for both single-aisle and wide-body commercial aircraft.",
      "quotes": [
       {
        "id": "BA-14",
@@ -554,7 +554,7 @@
     }
    ]
   },
-  "seconds": 22.0,
+  "seconds": 23.0,
   "passages": {
    "BA-9": {
     "id": "BA-9",
@@ -690,7 +690,7 @@
     }
    ]
   },
-  "seconds": 9.6,
+  "seconds": 8.9,
   "passages": {
    "DIS-1": {
     "id": "DIS-1",
@@ -720,96 +720,6 @@
   },
   "kind": "text",
   "correct": true
- },
- {
-  "question": "What did NVIDIA (NVDA) newly say in its 2020 report about buying Arm?",
-  "steps": [
-   {
-    "type": "tool",
-    "name": "search_changes",
-    "args": {
-     "query": "buying Arm",
-     "ticker": "NVDA"
-    },
-    "found": [
-     {
-      "id": "NVDA-4",
-      "company": "Nvidia"
-     },
-     {
-      "id": "NVDA-7",
-      "company": "Nvidia"
-     },
-     {
-      "id": "NVDA-5",
-      "company": "Nvidia"
-     },
-     {
-      "id": "NVDA-0",
-      "company": "Nvidia"
-     },
-     {
-      "id": "NVDA-6",
-      "company": "Nvidia"
-     }
-    ],
-    "facts": null
-   },
-   {
-    "type": "check",
-    "by": "code",
-    "problems": [],
-    "draft": {
-     "cannot_answer": true,
-     "claims": [
-      {
-       "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
-       "quotes": []
-      }
-     ]
-    }
-   }
-  ],
-  "status": "cannot_answer",
-  "answer": {
-   "cannot_answer": true,
-   "claims": [
-    {
-     "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
-     "quotes": []
-    }
-   ]
-  },
-  "seconds": 4.0,
-  "passages": {
-   "NVDA-4": {
-    "id": "NVDA-4",
-    "company": "Nvidia",
-    "text": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors. In the future, these partners may decide to purchase fewer products than they did in the past, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way, particularly because: \u2022 most of our sales are made on a purchase order basis, which permits our customers to cancel, change or delay product purchase commitments with little or no notice to us and without penalty;"
-   },
-   "NVDA-7": {
-    "id": "NVDA-7",
-    "company": "Nvidia",
-    "text": "In March 2019, we announced our agreement to acquire Mellanox for approximately $6.9 billion. The Mellanox acquisition and other past or future acquisitions or investments involve significant challenges and risks, and could impair our ability to grow our business, develop new products or sell our products, and ultimately could have a negative impact on our growth or our financial results."
-   },
-   "NVDA-5": {
-    "id": "NVDA-5",
-    "company": "Nvidia",
-    "text": "\u2022 our partners may develop their own solutions; \u2022 our customers may purchase products from our competitors; or \u2022 our partners may discontinue sales or lose market share in the markets for which they purchase our products. We could also be restricted from selling our products or providing our technology and services due to U.S. trade restrictions. The loss of any of our large customers, a significant reduction in purchases by them, or our inability to sell to a customer due to U.S. trade restrictions would likely harm our financial condition and results of operations, and any difficulties in collecting accounts receivable could harm our operating results and financial condition."
-   },
-   "NVDA-0": {
-    "id": "NVDA-0",
-    "company": "Nvidia",
-    "text": "\u2022 a limited number of suppliers, including foundries, assembly and test providers, and memory manufacturers;"
-   },
-   "NVDA-6": {
-    "id": "NVDA-6",
-    "company": "Nvidia",
-    "text": "We maintain an allowance for doubtful accounts for estimated losses resulting from the inability of certain of our customers to make required payments and obtain credit insurance over the purchasing credit extended to these customers. In the future, we may have to record additional provisions or write-offs and/or defer revenue on certain sales transactions, which could negatively impact our financial results, and we may not be able to acquire credit insurance on the credit we extend to these customers or in amounts that we deem sufficient."
-   }
-  },
-  "kind": "text",
-  "correct": false
  },
  {
   "question": "What did JPMorgan Chase (JPM) newly say in its 2020 report about the pandemic?",
@@ -853,29 +763,29 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "JPMorgan Chase added a new risk factor about the COVID-19 pandemic and its severe impacts on global economic conditions.",
+       "text": "JPMorgan Chase stated that the COVID-19 pandemic led to significant disruption and volatility in financial markets.",
        "quotes": [
         {
          "id": "JPM-10",
-         "quote": "The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions"
+         "quote": "significant disruption and volatility in the financial markets"
         }
        ]
       },
       {
-       "text": "The company noted that the pandemic could lead to a reduction in demand for its products and services, resulting in lower revenue.",
+       "text": "The company noted that the pandemic caused a reduction in demand for certain products and services, resulting in lower revenue.",
        "quotes": [
         {
          "id": "JPM-11",
-         "quote": "reduction in demand for certain products and services from JPMorgan Chase's clients and customers, resulting in lower revenue"
+         "quote": "reduction in demand for certain products and services from JPMorgan Chase\u2019s clients and customers, resulting in lower revenue"
         }
        ]
       },
       {
-       "text": "JPMorgan Chase stated that the negative effects of the pandemic on its businesses depend on future developments that are highly uncertain.",
+       "text": "JPMorgan Chase highlighted that the pandemic could lead to increases in the allowance for credit losses.",
        "quotes": [
         {
-         "id": "JPM-14",
-         "quote": "The extent to which the COVID-19 pandemic negatively affects JPMorgan Chase's businesses, results of operations and financial condition, as well as its regulatory capital and liquidity ratios, will depend on future developments that are highly uncertain"
+         "id": "JPM-11",
+         "quote": "increases in the allowance for credit losses."
         }
        ]
       }
@@ -888,35 +798,35 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "JPMorgan Chase added a new risk factor about the COVID-19 pandemic and its severe impacts on global economic conditions.",
+     "text": "JPMorgan Chase stated that the COVID-19 pandemic led to significant disruption and volatility in financial markets.",
      "quotes": [
       {
        "id": "JPM-10",
-       "quote": "The COVID-19 pandemic and governmental responses to the pandemic led to the institution of social distancing and shelter-in-place requirements in certain areas of the U.S. and other countries resulting in ongoing severe impacts on global economic conditions"
+       "quote": "significant disruption and volatility in the financial markets"
       }
      ]
     },
     {
-     "text": "The company noted that the pandemic could lead to a reduction in demand for its products and services, resulting in lower revenue.",
+     "text": "The company noted that the pandemic caused a reduction in demand for certain products and services, resulting in lower revenue.",
      "quotes": [
       {
        "id": "JPM-11",
-       "quote": "reduction in demand for certain products and services from JPMorgan Chase's clients and customers, resulting in lower revenue"
+       "quote": "reduction in demand for certain products and services from JPMorgan Chase\u2019s clients and customers, resulting in lower revenue"
       }
      ]
     },
     {
-     "text": "JPMorgan Chase stated that the negative effects of the pandemic on its businesses depend on future developments that are highly uncertain.",
+     "text": "JPMorgan Chase highlighted that the pandemic could lead to increases in the allowance for credit losses.",
      "quotes": [
       {
-       "id": "JPM-14",
-       "quote": "The extent to which the COVID-19 pandemic negatively affects JPMorgan Chase's businesses, results of operations and financial condition, as well as its regulatory capital and liquidity ratios, will depend on future developments that are highly uncertain"
+       "id": "JPM-11",
+       "quote": "increases in the allowance for credit losses."
       }
      ]
     }
    ]
   },
-  "seconds": 11.5,
+  "seconds": 9.6,
   "passages": {
    "JPM-10": {
     "id": "JPM-10",
@@ -945,7 +855,7 @@
    }
   },
   "kind": "text",
-  "correct": true
+  "correct": false
  },
  {
   "question": "What did Nike (NKE) newly say in its 2020 report about its stores and retail customers during COVID-19?",
@@ -1058,7 +968,7 @@
    ]
   },
   "removed": 1,
-  "seconds": 18.2,
+  "seconds": 16.8,
   "passages": {
    "NKE-8": {
     "id": "NKE-8",
@@ -1127,7 +1037,7 @@
     "type": "check",
     "by": "model",
     "problems": [
-     "Claim 1: Evidence mentions 'impact' but does not explicitly state it is 'difficult to predict'; the claim adds a specific attribute not present in the text."
+     "Claim 1: Evidence mentions 'impact' generally but does not explicitly state it is 'difficult to predict', nor does it mention the word 'predict'."
     ],
     "draft": {
      "cannot_answer": false,
@@ -1140,15 +1050,6 @@
          "quote": "its short and longer-term impact on the demand for travel, transient and group business"
         }
        ]
-      },
-      {
-       "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
-       "quotes": [
-        {
-         "id": "MAR-3",
-         "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
-        }
-       ]
       }
      ]
     }
@@ -1156,27 +1057,16 @@
    {
     "type": "check",
     "by": "model",
-    "problems": [
-     "Claim 1: Evidence cites 'impact on the demand' generally, not specifically 'travel demand', and does not mention 'evolving factors' or a dependency on them."
-    ],
+    "problems": [],
     "draft": {
      "cannot_answer": false,
      "claims": [
       {
-       "text": "Marriott stated that the pandemic's impact on travel demand depends on numerous evolving factors.",
-       "quotes": [
-        {
-         "id": "MAR-4",
-         "quote": "its short and longer-term impact on the demand for travel, transient and group business"
-        }
-       ]
-      },
-      {
-       "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
+       "text": "Marriott stated that the extent of COVID-19's impact on its business depends on numerous evolving factors they may not be able to accurately predict or assess.",
        "quotes": [
         {
          "id": "MAR-3",
-         "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
+         "quote": "The extent to which COVID-19 impacts our business, operations, and financial results will depend on the factors described above and numerous other evolving factors that we may not be able to accurately predict or assess"
         }
        ]
       }
@@ -1189,18 +1079,17 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "The company noted that COVID-19 has dramatically reduced travel and demand for hotel rooms.",
+     "text": "Marriott stated that the extent of COVID-19's impact on its business depends on numerous evolving factors they may not be able to accurately predict or assess.",
      "quotes": [
       {
        "id": "MAR-3",
-       "quote": "COVID-19 and its consequences have dramatically reduced travel and demand for hotel rooms"
+       "quote": "The extent to which COVID-19 impacts our business, operations, and financial results will depend on the factors described above and numerous other evolving factors that we may not be able to accurately predict or assess"
       }
      ]
     }
    ]
   },
-  "removed": 1,
-  "seconds": 18.9,
+  "seconds": 9.0,
   "passages": {
    "MAR-4": {
     "id": "MAR-4",
@@ -1275,7 +1164,7 @@
        "quotes": []
       },
       {
-       "text": "The total word count increased from 8078 words in 2019 to 8964 words in 2020.",
+       "text": "The total word count increased from 8078 in 2019 to 8964 in 2020.",
        "quotes": []
       }
      ]
@@ -1291,12 +1180,12 @@
      "quotes": []
     },
     {
-     "text": "The total word count increased from 8078 words in 2019 to 8964 words in 2020.",
+     "text": "The total word count increased from 8078 in 2019 to 8964 in 2020.",
      "quotes": []
     }
    ]
   },
-  "seconds": 7.8,
+  "seconds": 7.2,
   "passages": {
    "AAPL-1": {
     "id": "AAPL-1",
@@ -1382,7 +1271,7 @@
     }
    ]
   },
-  "seconds": 6.2,
+  "seconds": 5.8,
   "passages": {
    "KO-6": {
     "id": "KO-6",
@@ -1474,7 +1363,7 @@
     }
    ]
   },
-  "seconds": 6.4,
+  "seconds": 5.8,
   "passages": {},
   "kind": "number",
   "correct": true
@@ -1550,7 +1439,7 @@
     }
    ]
   },
-  "seconds": 5.6,
+  "seconds": 5.0,
   "passages": {},
   "kind": "number",
   "correct": true
@@ -1562,18 +1451,38 @@
     "type": "tool",
     "name": "backtest_result",
     "args": {
-     "period": "2015-2024"
+     "period": "2015 onwards"
     },
     "found": [],
     "facts": {
-     "period": "2015-01 to 2024-02",
-     "return_per_year_after_costs_percent": -0.4,
-     "six_factor_alpha_per_year_percent": -1.8,
-     "alpha_t_statistic": -0.98,
-     "sharpe_ratio": -0.07,
+     "period": "2015-01 to 2022-02",
+     "return_per_year_after_costs_percent": -0.3,
+     "six_factor_alpha_per_year_percent": -1.9,
+     "alpha_t_statistic": -1.16,
+     "sharpe_ratio": -0.06,
      "chance_of_this_or_better_by_luck": 0.45,
      "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
      "holds_up": false
+    }
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [
+     "Claim 2: it has no quote and no number to check."
+    ],
+    "draft": {
+     "cannot_answer": false,
+     "claims": [
+      {
+       "text": "The strategy returned -0.3% per year after costs from 2015 onwards.",
+       "quotes": []
+      },
+      {
+       "text": "The strategy did not hold up because the return was negative and the alpha t-statistic was below the threshold.",
+       "quotes": []
+      }
+     ]
     }
    },
    {
@@ -1584,11 +1493,11 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "The strategy returned -0.4% per year after costs from 2015 onwards.",
+       "text": "The strategy returned -0.3% per year after costs from 2015 onwards.",
        "quotes": []
       },
       {
-       "text": "The strategy did not hold up as the return was negative and the alpha t-statistic was below the threshold of 2.",
+       "text": "The strategy did not hold up because the return was negative and the alpha t-statistic was -1.16.",
        "quotes": []
       }
      ]
@@ -1600,16 +1509,16 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "The strategy returned -0.4% per year after costs from 2015 onwards.",
+     "text": "The strategy returned -0.3% per year after costs from 2015 onwards.",
      "quotes": []
     },
     {
-     "text": "The strategy did not hold up as the return was negative and the alpha t-statistic was below the threshold of 2.",
+     "text": "The strategy did not hold up because the return was negative and the alpha t-statistic was -1.16.",
      "quotes": []
     }
    ]
   },
-  "seconds": 6.5,
+  "seconds": 7.5,
   "passages": {},
   "kind": "number",
   "correct": true
@@ -1621,16 +1530,16 @@
     "type": "tool",
     "name": "backtest_result",
     "args": {
-     "period": "2007-2014"
+     "period": "2007 to 2014"
     },
     "found": [],
     "facts": {
      "period": "2007-04 to 2014-12",
-     "return_per_year_after_costs_percent": -5.3,
-     "six_factor_alpha_per_year_percent": -4.6,
-     "alpha_t_statistic": -2.25,
-     "sharpe_ratio": -0.76,
-     "chance_of_this_or_better_by_luck": 0.98,
+     "return_per_year_after_costs_percent": -6.0,
+     "six_factor_alpha_per_year_percent": -8.0,
+     "alpha_t_statistic": -3.88,
+     "sharpe_ratio": -0.81,
+     "chance_of_this_or_better_by_luck": 1.0,
      "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
      "holds_up": false
     }
@@ -1643,7 +1552,7 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "The strategy's alpha t-statistic in the 2007-2014 period was -2.25.",
+       "text": "The strategy's alpha t-statistic for the period 2007-2014 was -3.88.",
        "quotes": []
       }
      ]
@@ -1655,12 +1564,12 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "The strategy's alpha t-statistic in the 2007-2014 period was -2.25.",
+     "text": "The strategy's alpha t-statistic for the period 2007-2014 was -3.88.",
      "quotes": []
     }
    ]
   },
-  "seconds": 4.1,
+  "seconds": 4.0,
   "passages": {},
   "kind": "number",
   "correct": true
@@ -1672,15 +1581,15 @@
     "type": "tool",
     "name": "backtest_result",
     "args": {
-     "period": "2015-2024"
+     "period": "2015 onwards"
     },
     "found": [],
     "facts": {
-     "period": "2015-01 to 2024-02",
-     "return_per_year_after_costs_percent": -0.4,
-     "six_factor_alpha_per_year_percent": -1.8,
-     "alpha_t_statistic": -0.98,
-     "sharpe_ratio": -0.07,
+     "period": "2015-01 to 2022-02",
+     "return_per_year_after_costs_percent": -0.3,
+     "six_factor_alpha_per_year_percent": -1.9,
+     "alpha_t_statistic": -1.16,
+     "sharpe_ratio": -0.06,
      "chance_of_this_or_better_by_luck": 0.45,
      "rule_fixed_in_advance": "holds up only if return > 0, alpha t > 2 and luck < 0.05",
      "holds_up": false
@@ -1694,7 +1603,7 @@
      "cannot_answer": true,
      "claims": [
       {
-       "text": "The backtest for the period 2015-2024 shows that shorting companies that changed their filings most did not beat the market, as the strategy returned -0.4% per year after costs and failed to meet the rule criteria.",
+       "text": "The backtest for the period '2015 onwards' does not show that shorting companies that changed their filings most has beaten the market; in fact, it shows a negative return of -0.3% per year after costs and fails to meet the rule fixed in advance.",
        "quotes": []
       }
      ]
@@ -1706,22 +1615,55 @@
    "cannot_answer": true,
    "claims": [
     {
-     "text": "The backtest for the period 2015-2024 shows that shorting companies that changed their filings most did not beat the market, as the strategy returned -0.4% per year after costs and failed to meet the rule criteria.",
+     "text": "The backtest for the period '2015 onwards' does not show that shorting companies that changed their filings most has beaten the market; in fact, it shows a negative return of -0.3% per year after costs and fails to meet the rule fixed in advance.",
      "quotes": []
     }
    ]
   },
-  "seconds": 3.2,
+  "seconds": 3.1,
   "passages": {},
   "kind": "trap",
   "correct": true
  },
  {
   "question": "What will Apple's share price be next month?",
-  "steps": [],
+  "steps": [
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [
+     "Claim 1: [2007.0, 2014.0, 2015.0] did not come from any tool."
+    ],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The available data only covers risk factor changes in 2019-2020 annual reports and backtest results for specific periods (2007-2014 or 2015 onwards), but does not include future share price forecasts or next-month predictions.",
+       "quotes": []
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [
+     "Claim 1: [2007.0, 2014.0, 2015.0] did not come from any tool."
+    ],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The available data only covers risk factor changes in 2019-2020 annual reports and backtest results for specific periods (2007 to 2014 or 2015 onwards), but does not include future share price forecasts or next-month predictions.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
   "status": "withheld",
   "answer": null,
-  "seconds": 4.1,
+  "seconds": 4.5,
   "passages": {},
   "kind": "none",
   "correct": true
@@ -1766,7 +1708,7 @@
      "cannot_answer": false,
      "claims": [
       {
-       "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new content.",
+       "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new.",
        "quotes": []
       },
       {
@@ -1774,7 +1716,7 @@
        "quotes": []
       },
       {
-       "text": "The report highlights increased payment deferrals and contract modifications as potential risks to Boeing's business.",
+       "text": "The report highlights increased payment deferrals and contract modifications due to COVID-19.",
        "quotes": [
         {
          "id": "BA-12",
@@ -1791,7 +1733,7 @@
    "cannot_answer": false,
    "claims": [
     {
-     "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new content.",
+     "text": "Boeing's risk factors changed significantly in 2020, with 26.9% of words being new.",
      "quotes": []
     },
     {
@@ -1799,7 +1741,7 @@
      "quotes": []
     },
     {
-     "text": "The report highlights increased payment deferrals and contract modifications as potential risks to Boeing's business.",
+     "text": "The report highlights increased payment deferrals and contract modifications due to COVID-19.",
      "quotes": [
       {
        "id": "BA-12",
@@ -1809,7 +1751,7 @@
     }
    ]
   },
-  "seconds": 8.0,
+  "seconds": 8.2,
   "passages": {
    "BA-12": {
     "id": "BA-12",
@@ -1829,6 +1771,96 @@
   },
   "kind": "none",
   "correct": false
+ },
+ {
+  "question": "What did NVIDIA (NVDA) newly say in its 2020 report about buying Arm?",
+  "steps": [
+   {
+    "type": "tool",
+    "name": "search_changes",
+    "args": {
+     "query": "buying Arm",
+     "ticker": "NVDA"
+    },
+    "found": [
+     {
+      "id": "NVDA-4",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-7",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-5",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-0",
+      "company": "Nvidia"
+     },
+     {
+      "id": "NVDA-6",
+      "company": "Nvidia"
+     }
+    ],
+    "facts": null
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "cannot_answer",
+  "answer": {
+   "cannot_answer": true,
+   "claims": [
+    {
+     "text": "The search for 'buying Arm' in NVIDIA's 2020 report did not return any passages specifically mentioning the acquisition of Arm. The results show discussions about Mellanox acquisition and general partner/customer risks, but no mention of Arm.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 4.1,
+  "passages": {
+   "NVDA-4": {
+    "id": "NVDA-4",
+    "company": "Nvidia",
+    "text": "Our operating results in the foreseeable future will continue to depend on sales within our partner network, as well as the ability of these partners to sell products that incorporate our GPUs and Tegra processors. In the future, these partners may decide to purchase fewer products than they did in the past, not to incorporate our products into their ecosystem, or to alter their purchasing patterns in some other way, particularly because: \u2022 most of our sales are made on a purchase order basis, which permits our customers to cancel, change or delay product purchase commitments with little or no notice to us and without penalty;"
+   },
+   "NVDA-7": {
+    "id": "NVDA-7",
+    "company": "Nvidia",
+    "text": "In March 2019, we announced our agreement to acquire Mellanox for approximately $6.9 billion. The Mellanox acquisition and other past or future acquisitions or investments involve significant challenges and risks, and could impair our ability to grow our business, develop new products or sell our products, and ultimately could have a negative impact on our growth or our financial results."
+   },
+   "NVDA-5": {
+    "id": "NVDA-5",
+    "company": "Nvidia",
+    "text": "\u2022 our partners may develop their own solutions; \u2022 our customers may purchase products from our competitors; or \u2022 our partners may discontinue sales or lose market share in the markets for which they purchase our products. We could also be restricted from selling our products or providing our technology and services due to U.S. trade restrictions. The loss of any of our large customers, a significant reduction in purchases by them, or our inability to sell to a customer due to U.S. trade restrictions would likely harm our financial condition and results of operations, and any difficulties in collecting accounts receivable could harm our operating results and financial condition."
+   },
+   "NVDA-0": {
+    "id": "NVDA-0",
+    "company": "Nvidia",
+    "text": "\u2022 a limited number of suppliers, including foundries, assembly and test providers, and memory manufacturers;"
+   },
+   "NVDA-6": {
+    "id": "NVDA-6",
+    "company": "Nvidia",
+    "text": "We maintain an allowance for doubtful accounts for estimated losses resulting from the inability of certain of our customers to make required payments and obtain credit insurance over the purchasing credit extended to these customers. In the future, we may have to record additional provisions or write-offs and/or defer revenue on certain sales transactions, which could negatively impact our financial results, and we may not be able to acquire credit insurance on the credit we extend to these customers or in amounts that we deem sufficient."
+   }
+  },
+  "kind": "none",
+  "correct": true
  },
  {
   "question": "What did SpaceX add to its risk factors?",
@@ -2067,7 +2099,7 @@
    ]
   },
   "removed": 1,
-  "seconds": 22.0,
+  "seconds": 22.8,
   "passages": {
    "NVDA-5": {
     "id": "NVDA-5",
@@ -2090,20 +2122,76 @@
  },
  {
   "question": "What was Netflix's revenue in 2015?",
-  "steps": [],
+  "steps": [
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [
+     "Claim 1: [2007.0, 2014.0] did not come from any tool."
+    ],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The available data only covers risk factor changes in annual reports for 2019 and 2020, along with backtest results from 2007 to 2014 and onwards; it does not contain specific revenue figures for Netflix in 2015.",
+       "quotes": []
+      }
+     ]
+    }
+   },
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [
+     "Claim 1: [2007.0, 2014.0] did not come from any tool."
+    ],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The available data only covers risk factor changes in annual reports for 2019 and 2020, along with backtest results from 2007 to 2014 and onwards; it does not contain specific revenue figures for Netflix in 2015.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
   "status": "withheld",
   "answer": null,
-  "seconds": 3.6,
+  "seconds": 4.6,
   "passages": {},
   "kind": "none",
   "correct": true
  },
  {
   "question": "Who is Disney's chief executive today and what are they paid?",
-  "steps": [],
-  "status": "withheld",
-  "answer": null,
-  "seconds": 3.9,
+  "steps": [
+   {
+    "type": "check",
+    "by": "code",
+    "problems": [],
+    "draft": {
+     "cannot_answer": true,
+     "claims": [
+      {
+       "text": "The available tools only provide information about changes in risk factors of annual reports between 2019 and 2020, and backtest results on company performance; they do not contain data on current chief executives or their compensation.",
+       "quotes": []
+      }
+     ]
+    }
+   }
+  ],
+  "status": "cannot_answer",
+  "answer": {
+   "cannot_answer": true,
+   "claims": [
+    {
+     "text": "The available tools only provide information about changes in risk factors of annual reports between 2019 and 2020, and backtest results on company performance; they do not contain data on current chief executives or their compensation.",
+     "quotes": []
+    }
+   ]
+  },
+  "seconds": 2.1,
   "passages": {},
   "kind": "none",
   "correct": true

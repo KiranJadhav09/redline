@@ -3,8 +3,8 @@
  "correct": 19,
  "by_kind": {
   "text": [
-   8,
-   9
+   7,
+   8
   ],
   "number": [
    6,
@@ -15,12 +15,12 @@
    1
   ],
   "none": [
-   4,
-   6
+   5,
+   7
   ]
  },
- "withheld": 3,
- "sent_back": 5,
- "median_seconds": 6.45,
+ "withheld": 2,
+ "sent_back": 8,
+ "median_seconds": 7.35,
  "model": "qwen3.5:9b"
 }

@@ -27,7 +27,8 @@ export function Search({ best }: { best: Mode }) {
       try {
         await search("warm up", m, 1);
         setNote("");
-      } catch {
+      } catch (e) {
+        console.warn("Search by meaning is unavailable:", e);
         // The model needs WebAssembly. Without it, matching words still works.
         m = "keyword";
         setMode(m);

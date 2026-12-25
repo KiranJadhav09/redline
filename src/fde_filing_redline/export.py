@@ -11,6 +11,7 @@ from fde_filing_redline.backtest import MIN_FIRMS
 
 RES, BUILT, WEB = Path("results"), Path("data/built"), Path("web")
 PUBLIC, DATA = WEB / "public", WEB / "data"
+PACKS = 12  # company files are grouped, and the page finds the group from the rank
 HERO = "DIS"
 HERO_WORDS = "closing of theaters"
 
@@ -49,13 +50,16 @@ def main() -> None:
 
     shutil.rmtree(PUBLIC / "d", ignore_errors=True)
     listing = []
+    packs: list[dict] = [{} for _ in range(PACKS)]
     for i, f in firms.iterrows():
         mine = docs[docs.ticker == f.ticker]
         listing.append({"t": f.ticker, "name": f["name"], "share": round(float(f.redline), 4), "rank": i + 1})
-        dump(PUBLIC / "d/firm" / f"{f.ticker}.json", {
+        packs[i % PACKS][f.ticker] = {
             "words": [int(f.old_words), int(f.words)], "removed": int(f.removed),
             "passages": [{"id": p.id, "kind": p.kind, "text": p.text, "before": p.before} for p in mine.itertuples()],
-        })  # fmt: skip
+        }  # fmt: skip
+    for i, pack in enumerate(packs):
+        dump(PUBLIC / "d/firm" / f"{i}.json", pack)
     where = {t: i for i, t in enumerate(firms.ticker)}
     dump(PUBLIC / "d/search.json", {
         "firms": [[f["t"], f["name"]] for f in listing],

@@ -156,3 +156,4 @@ footer p + p { margin-top: 0.8rem; }
   html { scroll-behavior: auto; }
   .animate ins, .animate del { animation: none; }
 }
+.fail { margin-top: 1.4rem; font-weight: 600; }

@@ -30,7 +30,7 @@ const picks = ["text", "text", "trap", "number", "none", "none"].reduce<typeof r
   const next = SHOWN.find((r) => r.kind === kind && r.correct && !got.includes(r));
   return next ? [...got, next] : got;
 }, []);
-const wrong = runs.find((r) => !r.correct);
+const wrong = runs.findLast((r) => !r.correct && r.kind === "none");
 if (wrong) picks.push(wrong);
 const priced = backtest.coverage.filter((c) => c.ranked > 0);
 
@@ -118,6 +118,12 @@ export default function Page() {
             <p className="quiet">
               {month(after.from)} to {month(after.to)}, the period after the paper&rsquo;s data ends.
             </p>
+            {paper.net_year < 0 && (
+              <p className="lead">
+                It did not work here before 2015 either. From {paper.from.slice(0, 4)} to {paper.to.slice(0, 4)} the pattern ran backwards:
+                companies that rewrote the most did better. Our price data misses many companies that failed, which may be part of the reason.
+              </p>
+            )}
             <div className="charts">
               <Growth curve={backtest.curve} split={after.from} />
               <Luck era={after} />
