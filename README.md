@@ -87,3 +87,8 @@ Claude Opus 5.6 requires Anthropic to keep requests for 30 days, and the page te
 [EDGAR-CORPUS](https://huggingface.co/datasets/eloukas/edgar-corpus) (Apache 2.0), [10-X](https://huggingface.co/datasets/theaayushbajaj/10-X-raw-v1) (Apache 2.0), SEC submissions API, [S&P 500 history](https://github.com/fja05680/sp500) (MIT), Kenneth French data library, [FINSABER-data](https://huggingface.co/datasets/waylonli/FINSABER-data) prices (labelled Apache 2.0) for the workbench, and Yahoo Finance prices for private calculation only. Raw prices are not published.
 
 Research demonstration, not investment advice.
+
+## More projects
+- [BijakVidhi](https://github.com/KiranJadhav09/bijakvidhi): turns messy invoice exports into valid European e-invoices
+- [CareGap](https://github.com/KiranJadhav09/caregap): finds patients overdue for preventive care, without showing the AI any record
+- [Highwater](https://github.com/KiranJadhav09/highwater): two-day outlook for which rivers may rise
