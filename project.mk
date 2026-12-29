@@ -1,7 +1,9 @@
-.PHONY: check check-analyst evals-live data universe history backtest rag evals export web preview deploy
+.PHONY: site-data check check-analyst evals-live data universe history backtest rag evals export web preview deploy
 data: ## Download all source data (about 30 GB passes through, 6 GB is kept)
 	scripts/fetch_reference.sh
 	scripts/fetch_filings.sh
+site-data: ## Download only what the website needs, about 100 MB
+	scripts/fetch_site_data.sh
 universe: ## Match index members to SEC companies, prices and filing dates
 	uv run python -m fde_filing_redline.universe
 	uv run python -m fde_filing_redline.redline

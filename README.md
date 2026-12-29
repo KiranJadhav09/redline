@@ -2,9 +2,24 @@
 
 **Live site:** https://redline-research-eta.vercel.app
 
+![The Redline website, showing words struck out and added in a company's risk report](docs/images/home.png)
+
 An AI research desk that finds what companies changed in their yearly risk reports, answers questions about the changes with exact quotes, and tests whether the changes predict returns.
 
 **The answer: they did not.** From January 2015 to February 2022, buying the large US companies that changed least and shorting those that changed most returned -0.3% a year after costs. The pass mark was fixed before the test.
+
+```mermaid
+flowchart LR
+    A[Yearly risk reports] --> B[Compare with last year]
+    B --> C[Search index of changed passages]
+    C --> D[Analyst agent with four tools]
+    D --> E{Checker: quotes and numbers}
+    E -- fail --> D
+    E -- pass --> F[Answer with exact quotes]
+    B --> G[Backtest: do changes predict returns?]
+```
+
+**Stack:** Python, DuckDB, ONNX embeddings, a local LLM through Ollama, Next.js, TypeScript and Vercel.
 
 ## What is inside
 
@@ -23,6 +38,8 @@ An AI research desk that finds what companies changed in their yearly risk repor
 
 ```bash
 make setup      # Python packages
+make site-data  # website files, about 100 MB
+make web        # build the site
 make preview    # open the built site at http://localhost:8160
 make test
 make check      # browser engine against the Python backtest
